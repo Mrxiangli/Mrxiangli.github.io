@@ -82,8 +82,8 @@ layout: single
 ## <span class="lang-en">Publications</span><span class="lang-zh">发表论文</span>
 <div class="featured-publications">
   {% if site.publications %}
-    {% assign sorted_pubs = site.publications | sort: 'date' | reverse %}
-    {% for post in sorted_pubs %}
+    {% include sorted-publications.html %}
+    {% for post in sorted_publications %}
       {% include archive-single.html %}
     {% endfor %}
   {% else %}

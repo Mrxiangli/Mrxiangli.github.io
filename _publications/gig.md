@@ -2,6 +2,8 @@
 title: "Embodied Task Planning via Graph-Informed Action Generation with Large Language Models"
 collection: publications
 date: 2026-1-26   
+# Display ahead of RGCNN without changing the publication date.
+sort_date: 2026-06-24
 venue: 43rd International Conference on Machine Learning (ICML'26), Seoul, South Korea
 paperurl: 'https://icml.cc/virtual/2026/poster/61431'
 codeurl: ''

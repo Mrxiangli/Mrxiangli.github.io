@@ -7,7 +7,7 @@ permalink: /publications/
 
 <div class="publications-container">
 
-{% assign sorted_publications = site.publications | sort: 'date' | reverse %}
+{% include sorted-publications.html %}
 
 {% for pub in sorted_publications %}
   <div class="pub-card">
