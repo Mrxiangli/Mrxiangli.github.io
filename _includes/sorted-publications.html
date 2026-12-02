@@ -1,5 +1,6 @@
 {% assign publication_sort_keys = '' | split: ',' %}
 {% for publication in site.publications %}
+  {% if publication.hide_from_list %}{% continue %}{% endif %}
   {% assign sort_date = publication.sort_date | default: publication.date | date: '%Y%m%d' %}
   {% assign sort_key = sort_date | append: '|' | append: publication.url %}
   {% assign publication_sort_keys = publication_sort_keys | push: sort_key %}

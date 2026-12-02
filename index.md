@@ -7,6 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 layout: single
+body_class: academic-layout
 ---
 
 <div class="lang-en">
@@ -80,13 +81,9 @@ layout: single
 
 
 ## <span class="lang-en">Publications</span><span class="lang-zh">发表论文</span>
-<div class="featured-publications">
-  {% if site.publications %}
-    {% include sorted-publications.html %}
-    {% for post in sorted_publications %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% else %}
-    <p>Publications coming soon.</p>
-  {% endif %}
+<div class="publication-list">
+  {% include sorted-publications.html %}
+  {% for pub in sorted_publications %}
+    {% include publication-entry.html publication=pub %}
+  {% endfor %}
 </div>

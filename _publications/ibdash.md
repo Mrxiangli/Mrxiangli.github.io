@@ -2,7 +2,7 @@
 title: "DAG-based Task Orchestration for Edge Computing"
 collection: publications
 date: 2022-6-1   
-venue: '41st International Symposium on Reliable Distributed Systems, Vienna, Austria'
+venue: '41st International Symposium on Reliable Distributed Systems (SRDS 2022), Vienna, Austria'
 paperurl: 'https://arxiv.org/abs/2301.09278'
 codeurl: 'https://github.com/Mrxiangli/IBDASH---Task-Orchestration-for-DAG-based-Applications'
 authors: Xiang Li, Mustafa Abdallah, Shikhar Suryavansh, Mung Chiang, Kwang Taik Kim, Saurabh Bagchi

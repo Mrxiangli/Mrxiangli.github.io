@@ -1,9 +1,10 @@
 ---
 title: "Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving"
 collection: publications
-# Year-based sorting date; the site displays only the publication year.
-date: 2027-01-01
-venue: 'The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)'
+hide_from_list: true
+# Acceptance month used for sorting; the site displays only the year.
+date: 2026-12-01
+venue: '41st AAAI Conference on Artificial Intelligence (AAAI 2027)'
 paperurl: 'https://arxiv.org/abs/2608.03579'
 codeurl: ''
 authors: Xiang Li, Pengcheng Wang, Huazheng Wang, Saurabh Bagchi

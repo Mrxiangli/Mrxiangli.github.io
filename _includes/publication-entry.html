@@ -1,0 +1,23 @@
+{% assign paper = include.publication %}
+{% assign abstract_id = paper.url | slugify | prepend: 'abstract-' %}
+<article class="publication-entry">
+  <div class="publication-year">{{ paper.date | date: '%Y' }}</div>
+  <div class="publication-body">
+    <h3 class="publication-title">{{ paper.title }}</h3>
+    <p class="publication-authors">{{ paper.authors | replace: 'Xiang Li', '<strong>Xiang Li</strong>' }}</p>
+    {% if paper.equal_contribution %}<p class="publication-note"><span class="lang-en">* Equal contribution</span><span class="lang-zh">* 同等贡献</span></p>{% endif %}
+    <p class="publication-venue">{{ paper.venue }}</p>
+    <div class="publication-links">
+      {% if paper.paperurl %}<a href="{{ paper.paperurl }}"><span class="lang-en">Paper</span><span class="lang-zh">论文</span></a>{% endif %}
+      {% if paper.Abstract %}<button type="button" class="publication-abstract-toggle" aria-expanded="false" aria-controls="{{ abstract_id }}"><span class="lang-en">Abstract</span><span class="lang-zh">摘要</span></button>{% endif %}
+      {% if paper.codeurl and paper.codeurl != '' %}
+      <a href="{{ paper.codeurl }}"><span class="lang-en">Code</span><span class="lang-zh">代码</span></a>
+      {% endif %}
+    </div>
+    {% if paper.Abstract %}
+    <div class="publication-abstract" id="{{ abstract_id }}" hidden>
+      <p>{{ paper.Abstract }}</p>
+    </div>
+    {% endif %}
+  </div>
+</article>

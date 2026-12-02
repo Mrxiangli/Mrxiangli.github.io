@@ -12,7 +12,7 @@ layout: compress
     {% include analytics.html %}
   </head>
 
-  <body>
+  <body{% if page.body_class %} class="{{ page.body_class | escape }}"{% endif %}>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
