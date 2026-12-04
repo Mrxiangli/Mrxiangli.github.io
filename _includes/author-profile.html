@@ -23,10 +23,13 @@
         <span class="lang-zh">普渡大学在读博士生</span>
       </p>
     {% endif %}
-    <a href="{{ base_path }}/files/Xiang_Li_CV.pdf" class="btn--cv">
-      <i class="fas fa-file-pdf" aria-hidden="true"></i> 
-      <span class="lang-en">Download CV</span>
-      <span class="lang-zh">下载简历</span>
+    <a href="{{ '/resume_en.pdf' | relative_url }}" class="btn--cv lang-en" download="resume_en.pdf" hreflang="en">
+      <i class="fas fa-file-pdf" aria-hidden="true"></i>
+      Download CV
+    </a>
+    <a href="{{ '/resume_zh.pdf' | relative_url }}" class="btn--cv lang-zh" download="resume_zh.pdf" hreflang="zh">
+      <i class="fas fa-file-pdf" aria-hidden="true"></i>
+      下载简历
     </a>
   </div>
 
