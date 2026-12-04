@@ -29,6 +29,12 @@
   link: "/photography/album/?folder=/images/us_travel/moab"
   image: "/images/us_travel/moab/IMG_8039.JPEG"
 
+- title: "Zion National Park"
+  lat: 37.298393
+  lng: -113.026514
+  link: "/photography/album/?folder=/images/us_travel/zion"
+  image: "/images/us_travel/zion/003E7683-36E0-4676-8DC8-ECC665A0C40B_1_105_c.jpeg"
+
 - title: "Sequoia National Park"
   lat: 36.7509028599338
   lng: -117.55500980493426
