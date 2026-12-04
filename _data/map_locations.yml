@@ -78,6 +78,12 @@
   link: "/photography/album/?folder=/images/us_travel/great_smoky_mountains"
   image: "/images/us_travel/great_smoky_mountains/1499E5B2-D01F-405D-86AE-1365B7A72E20_1_105_c.jpeg"
 
+- title: "Shenandoah National Park"
+  lat: 38.492366
+  lng: -78.469077
+  link: "/photography/album/?folder=/images/us_travel/shenandoah"
+  image: "/images/us_travel/shenandoah/9ECED09D-EB05-47B2-9E63-5042B7FF594F_1_105_c.jpeg"
+
 - title: "Key West"
   lat: 24.555062572975782
   lng: -81.78107792805757
