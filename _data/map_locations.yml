@@ -72,6 +72,12 @@
   link: "/photography/album/?folder=/images/us_travel/joshuatree"
   image: "/images/us_travel/joshuatree/A9A5DE70-2FBA-4DFB-B683-E97BB1586905_1_105_c.jpeg"
 
+- title: "Great Smoky Mountains National Park"
+  lat: 35.601164
+  lng: -83.508183
+  link: "/photography/album/?folder=/images/us_travel/great_smoky_mountains"
+  image: "/images/us_travel/great_smoky_mountains/1499E5B2-D01F-405D-86AE-1365B7A72E20_1_105_c.jpeg"
+
 - title: "Key West"
   lat: 24.555062572975782
   lng: -81.78107792805757
