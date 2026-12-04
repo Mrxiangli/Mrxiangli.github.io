@@ -1,0 +1,109 @@
+(function () {
+  "use strict";
+  var cards = Array.from(document.querySelectorAll(".travel-album"));
+  if (!cards.length) return;
+
+  var pageSize = 6;
+  var page = 0;
+  var pages = Math.ceil(cards.length / pageSize);
+  var selected = -1;
+  var previous = document.getElementById("travel-previous");
+  var next = document.getElementById("travel-next");
+  var status = document.getElementById("travel-page-status");
+  var selectionStatus = document.getElementById("travel-selection-status");
+  var map = window.photoMap;
+  var markers = [];
+  var mapPanel = document.getElementById("travel-map-panel");
+  var mapToggle = document.getElementById("travel-map-toggle");
+  var mobile = window.matchMedia("(max-width: 900px)");
+  var mobileMapOpen = false;
+  var bounds;
+
+  function renderPage() {
+    cards.forEach(function (card, index) {
+      card.hidden = Math.floor(index / pageSize) !== page;
+      card.classList.toggle("is-selected", index === selected);
+      if (index === selected) card.setAttribute("aria-current", "true");
+      else card.removeAttribute("aria-current");
+    });
+    previous.disabled = page === 0;
+    next.disabled = page === pages - 1;
+    status.innerHTML = '<span class="lang-en">Page ' + (page + 1) + ' of ' + pages + '</span><span class="lang-zh">第 ' + (page + 1) + ' / ' + pages + ' 页</span>';
+  }
+
+  function changePage(offset) {
+    page = Math.max(0, Math.min(pages - 1, page + offset));
+    renderPage();
+    // Keep keyboard focus usable when the clicked end-page button is disabled.
+    if (document.activeElement === previous && previous.disabled) next.focus();
+    if (document.activeElement === next && next.disabled) previous.focus();
+  }
+  previous.addEventListener("click", function () { changePage(-1); });
+  next.addEventListener("click", function () { changePage(1); });
+  document.getElementById("travel-pagination").hidden = pages <= 1;
+  renderPage();
+
+  if (!map || !window.L) {
+    document.getElementById("travel-map-error").hidden = false;
+    document.getElementById("photo-map").hidden = true;
+    return;
+  }
+
+  cards.forEach(function (card, index) {
+    var lat = Number(card.dataset.lat);
+    var lng = Number(card.dataset.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+    var marker = L.marker([lat, lng], { title: card.dataset.title, alt: card.dataset.title }).addTo(map);
+    var popup = document.createElement("a");
+    popup.href = card.href;
+    popup.textContent = card.dataset.title;
+    marker.bindPopup(popup);
+    marker.on("click", function () {
+      selected = index;
+      page = Math.floor(index / pageSize);
+      renderPage();
+      selectionStatus.textContent = card.dataset.title;
+      // The selected card is directly below the optional map on small screens.
+      if (mobile.matches) card.focus({ preventScroll: true });
+    });
+    card.addEventListener("mouseenter", function () { marker.setZIndexOffset(1000); });
+    card.addEventListener("mouseleave", function () { marker.setZIndexOffset(0); });
+    markers.push(marker);
+  });
+
+  if (markers.length) bounds = L.featureGroup(markers).getBounds();
+  function showAllPlaces() {
+    if (bounds) map.fitBounds(bounds, { padding: [25, 25], maxZoom: 5, animate: false });
+  }
+  var reset = document.getElementById("travel-map-reset");
+  reset.hidden = false;
+  reset.addEventListener("click", function () {
+    selected = -1;
+    renderPage();
+    map.closePopup();
+    showAllPlaces();
+  });
+
+  function updateMapLayout() {
+    mapToggle.hidden = !mobile.matches;
+    mapPanel.hidden = mobile.matches && !mobileMapOpen;
+    mapToggle.setAttribute("aria-expanded", String(!mapPanel.hidden));
+    mapToggle.innerHTML = mobileMapOpen
+      ? '<span class="lang-en">Hide map</span><span class="lang-zh">隐藏地图</span>'
+      : '<span class="lang-en">Show map</span><span class="lang-zh">显示地图</span>';
+    if (!mapPanel.hidden) {
+      requestAnimationFrame(function () { map.invalidateSize(); showAllPlaces(); });
+    }
+  }
+  mapToggle.addEventListener("click", function () {
+    mobileMapOpen = !mobileMapOpen;
+    updateMapLayout();
+  });
+  mobile.addEventListener("change", updateMapLayout);
+  if (window.ResizeObserver) {
+    new ResizeObserver(function () {
+      if (!mapPanel.hidden) map.invalidateSize();
+    }).observe(document.getElementById("photo-map"));
+  }
+  updateMapLayout();
+}());
