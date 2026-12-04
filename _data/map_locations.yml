@@ -41,6 +41,12 @@
   link: "/photography/album/?folder=/images/us_travel/grandcanyon"
   image: "/images/us_travel/grandcanyon/IMG_8115.JPEG"
 
+- title: "Antelope Canyon"
+  lat: 36.861964
+  lng: -111.374342
+  link: "/photography/album/?folder=/images/us_travel/antelope_canyon"
+  image: "/images/us_travel/antelope_canyon/1ECD0DAA-207D-452F-9F27-0725ABD47209_1_105_c.jpeg"
+
 
 - title: "Rocky Mountain National Park"
   lat: 40.358987120559256
