@@ -48,7 +48,6 @@
   #travel-next::after { content: "→"; margin-left: 0.6rem; }
   #travel-page-status { font-size: 12px; color: var(--site-muted); text-align: center; font-variant-numeric: tabular-nums; }
   #travel-map-toggle { margin-bottom: 1.25rem; }
-  .corner-cat { position: static; display: block; width: 72px; margin: 2rem 0 0 1.5rem; }
 
   @media (max-width: 1100px) { .travel-explorer { gap: 1.5rem; } }
   @media (max-width: 900px) {
@@ -65,5 +64,4 @@
     .travel-album h3 { font-size: 12px; }
   }
   @media (prefers-reduced-motion: reduce) { .travel-album img, .travel-map-dot span, .travel-control { transition: none; } }
-  @media print { .corner-cat { display: none; } }
 }

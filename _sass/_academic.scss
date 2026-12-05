@@ -76,7 +76,6 @@
   .publication-abstract { margin-top: 0.85rem; padding: 1.2rem 1.4rem; background: var(--site-surface); border-radius: var(--site-radius); font-size: 14px; }
   .publication-abstract[hidden] { display: none; }
   .publication-abstract p { margin: 0; color: var(--site-text); line-height: 1.8; }
-  .corner-cat { position: static; display: block; width: 72px; margin: 2rem 0 0 1.5rem; }
 
   @media (max-width: 1000px) {
     .profile-intro { grid-template-columns: minmax(0, 1fr) 185px; gap: 2.5rem; }
@@ -102,5 +101,4 @@
     .publication-links a, .publication-links button { min-height: 44px; }
     .research-heading { font-size: 34px; }
   }
-  @media print { .corner-cat { display: none; } }
 }
