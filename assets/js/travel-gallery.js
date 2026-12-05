@@ -17,14 +17,32 @@
   var mapToggle = document.getElementById("travel-map-toggle");
   var mobile = window.matchMedia("(max-width: 900px)");
   var mobileMapOpen = false;
+  var narrowGallery = window.matchMedia("(max-width: 600px)");
+  var grid = document.getElementById("travel-album-grid");
   var bounds;
 
   function renderPage() {
+    var columns = narrowGallery.matches ? 2 : 3;
+    var rows = document.createDocumentFragment();
+    var row;
     cards.forEach(function (card, index) {
       card.hidden = Math.floor(index / pageSize) !== page;
       card.classList.toggle("is-selected", index === selected);
       if (index === selected) card.setAttribute("aria-current", "true");
       else card.removeAttribute("aria-current");
+      if (!card.hidden) {
+        if (index % pageSize % columns === 0) {
+          row = document.createElement("div");
+          row.className = "travel-album-row";
+          rows.appendChild(row);
+        }
+        row.appendChild(card);
+      }
+    });
+    grid.replaceChildren(rows);
+    markers.forEach(function (marker) {
+      var element = marker.getElement();
+      if (element) element.classList.toggle("is-selected", marker.albumIndex === selected);
     });
     previous.disabled = page === 0;
     next.disabled = page === pages - 1;
@@ -41,6 +59,7 @@
   previous.addEventListener("click", function () { changePage(-1); });
   next.addEventListener("click", function () { changePage(1); });
   document.getElementById("travel-pagination").hidden = pages <= 1;
+  narrowGallery.addEventListener("change", renderPage);
   renderPage();
 
   if (!map || !window.L) {
@@ -53,7 +72,12 @@
     var lat = Number(card.dataset.lat);
     var lng = Number(card.dataset.lng);
     if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
-    var marker = L.marker([lat, lng], { title: card.dataset.title, alt: card.dataset.title }).addTo(map);
+    var marker = L.marker([lat, lng], {
+      title: card.dataset.title,
+      alt: card.dataset.title,
+      icon: L.divIcon({ className: "travel-map-dot", html: '<span></span>', iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -10] })
+    }).addTo(map);
+    marker.albumIndex = index;
     var popup = document.createElement("a");
     popup.href = card.href;
     popup.textContent = card.dataset.title;

@@ -1,4 +1,6 @@
 - title: "Dumpling"
+  image_width: 1620
+  image_height: 1080
   lat: 29.754646636336762
   lng: -95.36373224730274
   link: "/photography/album/?folder=/images/dumpling"
@@ -6,48 +8,64 @@
   image: "/images/dumpling/DSC_0285.JPEG" 
 
 - title: "Yellowstone National Park"
+  image_width: 1620
+  image_height: 1080
   lat: 44.4280
   lng: -110.5885
   link: "/photography/album/?folder=/images/us_travel/yellowstone"
   image: "/images/us_travel/yellowstone/IMG_7930.JPEG"
 
 - title: "Acadia National Park"
+  image_width: 6000
+  image_height: 4000
   lat:  44.34243595361121
   lng: -68.25630009773117
   link: "/photography/album/?folder=/images/us_travel/acadia"
   image: "/images/us_travel/acadia/DSC_0630.JPEG"
 
 - title: "Yosemite National Park"
+  image_width: 768
+  image_height: 1024
   lat:  37.87650368415085
   lng: -119.47352932280877
   link: "/photography/album/?folder=/images/us_travel/yosemite"
   image: "/images/us_travel/yosemite/83B113EC-7D2C-4281-B1EA-534CF4F78665_1_105_c.jpeg"
 
 - title: "Arches National Park"
+  image_width: 1620
+  image_height: 1080
   lat:    38.741360406474804
   lng: -109.54788612614294
   link: "/photography/album/?folder=/images/us_travel/moab"
   image: "/images/us_travel/moab/IMG_8039.JPEG"
 
 - title: "Zion National Park"
+  image_width: 768
+  image_height: 1024
   lat: 37.298393
   lng: -113.026514
   link: "/photography/album/?folder=/images/us_travel/zion"
   image: "/images/us_travel/zion/003E7683-36E0-4676-8DC8-ECC665A0C40B_1_105_c.jpeg"
 
 - title: "Sequoia National Park"
+  image_width: 4032
+  image_height: 3024
   lat: 36.7509028599338
   lng: -117.55500980493426
   link: "/photography/album/?folder=/images/us_travel/sequoia"
   image: "/images/us_travel/sequoia/0D5BACE5-D0C4-4A48-A1E5-008EA0B31C57.jpeg"
 
 - title: "Grand Canyon National Park"
+  image_width: 1620
+  image_height: 1080
   lat: 36.32330265162818
   lng: -112.27750685444694
   link: "/photography/album/?folder=/images/us_travel/grandcanyon"
   image: "/images/us_travel/grandcanyon/IMG_8115.JPEG"
 
 - title: "Antelope Canyon"
+  image_width: 1086
+  image_height: 724
   lat: 36.861964
   lng: -111.374342
   link: "/photography/album/?folder=/images/us_travel/antelope_canyon"
@@ -55,54 +73,72 @@
 
 
 - title: "Rocky Mountain National Park"
+  image_width: 1620
+  image_height: 1080
   lat: 40.358987120559256
   lng: -105.61400408444865
   link: "/photography/album/?folder=/images/us_travel/rockymountain"
   image: "/images/us_travel/rockymountain/IMG_8128.JPEG"
 
 - title: "Death Valley National Park"
+  image_width: 2048
+  image_height: 1536
   lat: 36.59821219846839
   lng: -116.93881053111582
   link: "/photography/album/?folder=/images/us_travel/deathvalley"
   image: "/images/us_travel/deathvalley/8C9AB977-C79B-4C05-B618-56BF5CD2CD7F_1_102_o.jpeg"
 
 - title: "Joshua Tree National Park"
+  image_width: 1086
+  image_height: 724
   lat: 33.899542883797366
   lng: -115.84012493335774
   link: "/photography/album/?folder=/images/us_travel/joshuatree"
   image: "/images/us_travel/joshuatree/A9A5DE70-2FBA-4DFB-B683-E97BB1586905_1_105_c.jpeg"
 
 - title: "Great Smoky Mountains National Park"
+  image_width: 1024
+  image_height: 768
   lat: 35.601164
   lng: -83.508183
   link: "/photography/album/?folder=/images/us_travel/great_smoky_mountains"
   image: "/images/us_travel/great_smoky_mountains/1499E5B2-D01F-405D-86AE-1365B7A72E20_1_105_c.jpeg"
 
 - title: "Shenandoah National Park"
+  image_width: 1024
+  image_height: 768
   lat: 38.492366
   lng: -78.469077
   link: "/photography/album/?folder=/images/us_travel/shenandoah"
   image: "/images/us_travel/shenandoah/9ECED09D-EB05-47B2-9E63-5042B7FF594F_1_105_c.jpeg"
 
 - title: "Key West"
+  image_width: 769
+  image_height: 1024
   lat: 24.555062572975782
   lng: -81.78107792805757
   link: "/photography/album/?folder=/images/us_travel/keywest"
   image: "/images/us_travel/keywest/D900B6D9-C401-4604-9172-3CC8C0F03E3C_1_105_c.jpeg"
 
 - title: "Pictured Rock National Lakeshore"
+  image_width: 768
+  image_height: 1024
   lat: 46.56897471994597
   lng: -86.31795095685393
   link: "/photography/album/?folder=/images/us_travel/picturedrock"
   image: "/images/us_travel/picturedrock/81E921B2-7069-4E4D-84F3-37078687A813_1_105_c.jpeg"
 
 - title: "Niagara Falls"
+  image_width: 1024
+  image_height: 768
   lat: 43.09065231996332
   lng: -79.08844368119456
   link: "/photography/album/?folder=/images/us_travel/niagara"
   image: "/images/us_travel/niagara/A855537A-DE40-48D6-8847-82AAE79609B6_1_105_c.jpeg"
 
 - title: "Chicago"
+  image_width: 1024
+  image_height: 768
   lat: 41.88166596925257
   lng: -87.62957923160995
   link: "/photography/album/?folder=/images/us_travel/chicago"

@@ -21,10 +21,10 @@ title: Photography & Life
   <section id="travel-map-panel" class="travel-map-panel" aria-labelledby="travel-map-heading">
     <div class="travel-panel-heading">
       <h2 id="travel-map-heading"><span class="lang-en">On the map</span><span class="lang-zh">旅行足迹</span></h2>
-      <button id="travel-map-reset" class="travel-control" type="button" hidden><span class="lang-en">Show all places</span><span class="lang-zh">查看全部地点</span></button>
+      <button id="travel-map-reset" class="travel-control" type="button" hidden><span class="lang-en">Reset view</span><span class="lang-zh">重置视图</span></button>
     </div>
-    <p class="travel-hint"><span class="lang-en">Choose a pin to find its album.</span><span class="lang-zh">点击地图标记，查找对应相册。</span></p>
     <div id="photo-map" class="styled-map" aria-label="Photo locations"></div>
+    <p class="travel-hint"><span class="lang-en">A collection of places, near and far.<br>Choose a dot to explore an album.</span><span class="lang-zh">远近之间，皆是风景。<br>点击圆点，探索相册。</span></p>
     <p id="travel-map-error" class="travel-hint" hidden><span class="lang-en">The map is unavailable. You can still browse every album.</span><span class="lang-zh">地图暂时不可用，您仍可浏览所有相册。</span></p>
   </section>
 
@@ -33,12 +33,13 @@ title: Photography & Life
       <h2 id="travel-albums-heading"><span class="lang-en">Photo albums</span><span class="lang-zh">旅行相册</span></h2>
       <span class="travel-count">{{ site.data.map_locations.size }} <span class="lang-en">places</span><span class="lang-zh">个地点</span></span>
     </div>
-    <p class="travel-hint"><span class="lang-en">Open an album to explore the photographs.</span><span class="lang-zh">打开相册，浏览旅行中的照片。</span></p>
     <div id="travel-album-grid" class="travel-album-grid">
       {% for album in site.data.map_locations %}
-      <a href="{{ album.link | relative_url }}" class="travel-album" data-lat="{{ album.lat }}" data-lng="{{ album.lng }}" data-title="{{ album.title | escape }}">
-        <div class="travel-album-image"><img src="{{ album.image | relative_url }}" alt="" loading="lazy" width="480" height="270"></div>
-        <h3>{{ album.title }}</h3>
+      {% assign cover_width = album.image_width | default: 3 %}
+      {% assign cover_height = album.image_height | default: 2 %}
+      <a href="{{ album.link | relative_url }}" class="travel-album" style="--photo-ratio: {{ cover_width | times: 1.0 | divided_by: cover_height }}" data-lat="{{ album.lat }}" data-lng="{{ album.lng }}" data-title="{{ album.title | escape }}">
+        <div class="travel-album-image"><img src="{{ album.image | relative_url }}" alt="" loading="lazy" width="{{ album.image_width | default: 3 }}" height="{{ album.image_height | default: 2 }}"></div>
+        <div class="travel-album-caption"><h3>{{ album.title }}</h3><span aria-hidden="true">↗</span></div>
       </a>
       {% endfor %}
     </div>
