@@ -64,7 +64,7 @@
         if (preview && preview.sources && preview.sources.length) {
           img.width = preview.width;
           img.height = preview.height;
-          img.sizes = "(max-width: 600px) calc(100vw - 40px), (max-width: 900px) calc(50vw - 48px), (min-width: 1440px) 440px, calc(33.333vw - 38px)";
+          img.sizes = "(max-width: 600px) calc(100vw - 40px), (max-width: 900px) calc(50vw - 38px), (min-width: 1280px) 396px, calc(33.333vw - 31px)";
           img.srcset = preview.sources.map(function (source) { return assetUrl(source.path) + " " + source.width + "w"; }).join(", ");
           img.src = assetUrl(preview.sources[0].path);
           // A missing generated preview should never hide the original photo.
