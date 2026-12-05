@@ -1,5 +1,7 @@
 ---
 permalink: /publications/
+layout: single
+author_profile: false
 body_class: academic-layout
 ---
 

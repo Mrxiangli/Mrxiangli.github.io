@@ -1,0 +1,32 @@
+<section class="profile-intro" aria-labelledby="profile-name">
+  <div class="profile-copy">
+    <p class="profile-eyebrow"><span class="lang-en">Computer Engineering · Purdue University</span><span class="lang-zh">计算机工程 · 普渡大学</span></p>
+    <h1 id="profile-name" class="profile-name">Xiang Li <span class="profile-native-name" lang="zh">李想</span></h1>
+    <div class="profile-bio">
+      <div class="lang-en">
+        <p>I am a Computer Engineering Ph.D. student at Purdue University advised by Professor Saurabh Bagchi, specializing in Systems for Machine Learning.</p>
+        <p>My research at the <a href="https://engineering.purdue.edu/dcsl/" target="_blank" rel="noopener">Dependable Computing System Lab</a> focuses on optimizing large language model (LLM) inference on GPU clusters and developing efficient AI solutions for resource-constrained embedded devices. During my internship at Futurewei Technologies, I worked on agent memory architectures and planning.</p>
+      </div>
+      <div class="lang-zh">
+        <p>我是普渡大学计算机工程专业的博士生，专注于机器学习系统。</p>
+        <p>我在<a href="https://engineering.purdue.edu/dcsl/" target="_blank" rel="noopener">可靠计算系统实验室（DCSL）</a>的研究重点是优化 GPU 集群上的大语言模型（LLM）推理，并为资源受限的嵌入式设备开发高效的 AI 解决方案。在 Futurewei Technologies 实习期间，我参与了智能体记忆架构和规划的研究工作。</p>
+      </div>
+    </div>
+    <ul class="profile-topics" aria-label="Research interests">
+      <li><span class="lang-en">LLM inference</span><span class="lang-zh">大模型推理</span></li>
+      <li><span class="lang-en">Agent memory</span><span class="lang-zh">智能体记忆</span></li>
+      <li><span class="lang-en">Distributed systems</span><span class="lang-zh">分布式系统</span></li>
+    </ul>
+    <nav class="profile-links" aria-label="Contact and academic profiles">
+      <a class="profile-cv lang-en" href="{{ '/resume_en.pdf' | relative_url }}" download="resume_en.pdf" hreflang="en">Download CV <span aria-hidden="true">↓</span></a>
+      <a class="profile-cv lang-zh" href="{{ '/resume_zh.pdf' | relative_url }}" download="resume_zh.pdf" hreflang="zh">下载简历 <span aria-hidden="true">↓</span></a>
+      <a href="mailto:{{ site.author.email }}"><span class="lang-en">Email</span><span class="lang-zh">邮箱</span></a>
+      <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+    </nav>
+  </div>
+  <div class="profile-portrait">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Xiang Li" width="581" height="729" decoding="async" fetchpriority="high">
+  </div>
+</section>

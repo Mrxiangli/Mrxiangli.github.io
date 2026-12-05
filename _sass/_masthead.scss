@@ -4,9 +4,9 @@
 
 .masthead {
   position: relative;
-  border-bottom: 1px solid #e8ecf0;
-  background: #fff;
-  color: #303946;
+  border-bottom: 1px solid var(--site-line);
+  background: var(--site-bg);
+  color: var(--site-text);
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
   -webkit-animation-delay: 0.15s;
@@ -18,7 +18,7 @@
     @include clearfix;
     max-width: 1280px;
     padding: 1.25rem 2rem;
-    font-family: $sans-serif-narrow;
+    font-family: var(--site-sans);
     font-size: 14px;
     line-height: 1.7;
 
@@ -36,10 +36,14 @@
     }
   }
 
-  .greedy-nav a { color: #303946; }
-  .greedy-nav a:hover { color: #173652; }
+  .greedy-nav { background: transparent; }
+  .greedy-nav a { color: var(--site-text); }
+  .greedy-nav a:hover { color: var(--site-accent); }
+  .greedy-nav .visible-links a::before { height: 1px; background: var(--site-accent); }
+  .lang-toggle a { min-height: 32px; border-color: var(--site-line); background: var(--site-surface); }
+  .lang-toggle a::before { display: none; }
   .greedy-nav a:focus-visible, .greedy-nav button:focus-visible {
-    outline: 2px solid #254e78;
+    outline: 2px solid var(--site-accent);
     outline-offset: 4px;
     border-radius: 2px;
   }
