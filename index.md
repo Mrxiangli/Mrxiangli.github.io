@@ -39,7 +39,7 @@ body_class: academic-layout
       <h3><span class="lang-en">B.S. in Computer Engineering</span><span class="lang-zh">计算机工程学士</span></h3>
       <p><span class="lang-en">Purdue University · With Distinction</span><span class="lang-zh">普渡大学 · 优秀毕业生</span></p>
     </div>
-    <div class="education-date">2019</div>
+    <div class="education-date">2015 – 2019</div>
   </div>
 </div>
 
