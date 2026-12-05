@@ -9,10 +9,6 @@ title: Photography & Life
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-<div class="photography-hero">
-  <p class="travel-intro"><span class="lang-en">Places explored, moments collected.</span><span class="lang-zh">走过的地方，珍藏的瞬间。</span></p>
-</div>
-
 <button id="travel-map-toggle" class="travel-control" type="button" aria-expanded="false" aria-controls="travel-map-panel" hidden>
   <span class="lang-en">Show map</span><span class="lang-zh">显示地图</span>
 </button>
