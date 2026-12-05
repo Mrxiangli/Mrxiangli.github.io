@@ -56,6 +56,8 @@ title: Photography & Life
   if (window.L) {
   var photoMap = L.map('photo-map', {
     scrollWheelZoom: false,
+    zoomSnap: 0.25,
+    zoomDelta: 0.5,
     zoomControl: false
   }).setView([37.8, -96], 4);
 
