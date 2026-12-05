@@ -4,7 +4,7 @@
   font-size: 16px;
   line-height: 1.6;
   background: #fafbf9;
-  #main, .masthead__inner-wrap { max-width: 1440px; padding-left: 2.5rem; padding-right: 2.5rem; }
+  #main { max-width: 1440px; padding-left: 2.5rem; padding-right: 2.5rem; }
   #main { margin-top: 2.5rem; }
   .page { float: none; width: 100%; padding: 0; margin: 0; }
   .page__title { font-size: 36px; font-weight: 600; color: #233632; letter-spacing: -0.045em; line-height: 1.15; margin-bottom: 0.6rem; }
@@ -56,7 +56,7 @@
     #photo-map { height: 300px; }
   }
   @media (max-width: 600px) {
-    #main, .masthead__inner-wrap { padding-left: 1.25rem; padding-right: 1.25rem; }
+    #main { padding-left: 1.25rem; padding-right: 1.25rem; }
     .page__title { font-size: 30px; }
     .travel-album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .travel-album-row { gap: 0.85rem; }

@@ -17,15 +17,6 @@
     border-radius: 2px;
   }
 
-  .masthead { border-bottom-color: #e8ecf0; }
-  .masthead__inner-wrap {
-    max-width: 1280px;
-    padding: 1.25rem 2rem;
-    font-size: 14px;
-  }
-  .masthead__menu-item--lg { font-size: 17px; }
-  .greedy-nav a { color: #303946; }
-
   #main {
     max-width: 1280px;
     margin: 3.75rem auto 0;
@@ -197,7 +188,7 @@
     .corner-cat { position: static; display: block; width: 76px; margin: 2rem 0 0 1.25rem; }
   }
   @media (max-width: 600px) {
-    #main, .masthead__inner-wrap { padding-left: 1.25rem; padding-right: 1.25rem; }
+    #main { padding-left: 1.25rem; padding-right: 1.25rem; }
     .news-item { flex-direction: column; gap: 0.25rem; }
     .publication-entry { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
     .publication-title { font-size: 16px; }
