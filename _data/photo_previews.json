@@ -1,0 +1,1458 @@
+{
+  "/images/dumpling/DSC_0285.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/c7e1a0ea4499e06e-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/c7e1a0ea4499e06e-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/dumpling/DSC_1133.JPEG": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/e3e51596a10d5402-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/e3e51596a10d5402-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/dumpling/IMG_1844.JPEG": {
+    "height": 1536,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/e84904997aab76a7-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 960,
+        "path": "/assets/photo-previews/e84904997aab76a7-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 2048
+  },
+  "/images/dumpling/IMG_4878.JPEG": {
+    "height": 2299,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/cf4bd269a9677bfb-640.jpg",
+        "width": 534
+      },
+      {
+        "height": 1280,
+        "path": "/assets/photo-previews/cf4bd269a9677bfb-1280.jpg",
+        "width": 1068
+      }
+    ],
+    "width": 1919
+  },
+  "/images/dumpling/IMG_4896.JPEG": {
+    "height": 2048,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/763647f1bf4e124a-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1280,
+        "path": "/assets/photo-previews/763647f1bf4e124a-1280.jpg",
+        "width": 960
+      }
+    ],
+    "width": 1536
+  },
+  "/images/dumpling/IMG_7499.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/8c0bdca82755fedb-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/8c0bdca82755fedb-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/dumpling/IMG_7503.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/b57d63f48f37d9cb-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/b57d63f48f37d9cb-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/dumpling/IMG_7676.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/ccbde79079edfa2f-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/ccbde79079edfa2f-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/dumpling/IMG_7680.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/8604b8cd1ff775e0-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/8604b8cd1ff775e0-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/dumpling/IMG_7681.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/7d671b8bf1fbb0ee-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/7d671b8bf1fbb0ee-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/dumpling/IMG_9698.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/7be98b0bc73656f5-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/7be98b0bc73656f5-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/acadia/DSC_0529.JPEG": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/10759daa3ea76e3b-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/10759daa3ea76e3b-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/us_travel/acadia/DSC_0585.JPEG": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/abfb559f9ec0a26f-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/abfb559f9ec0a26f-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/us_travel/acadia/DSC_0628.JPEG": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/eea00e81e6af5f04-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/eea00e81e6af5f04-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/us_travel/acadia/DSC_0630.JPEG": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/4a599cc71eb58a1a-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/4a599cc71eb58a1a-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/us_travel/acadia/DSC_0659.JPEG": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/165f64f2415a9be1-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/165f64f2415a9be1-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/us_travel/antelope_canyon/0EB53D81-A218-44A9-B1C0-315C284575C4_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/acacaa34e65da387-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/acacaa34e65da387-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/antelope_canyon/1ECD0DAA-207D-452F-9F27-0725ABD47209_1_105_c.jpeg": {
+    "height": 724,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/58804e57f45ad147-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 724,
+        "path": "/assets/photo-previews/58804e57f45ad147-1086.jpg",
+        "width": 1086
+      }
+    ],
+    "width": 1086
+  },
+  "/images/us_travel/antelope_canyon/24751748-DA23-465D-A829-ED097BD49F17_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/cd744ae80412c140-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/cd744ae80412c140-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/antelope_canyon/733BB4D1-7D72-4AA7-A875-52F3014549D1_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/7a2da882404f298d-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/7a2da882404f298d-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/antelope_canyon/9643DD65-211E-4C26-AE36-C5559017307C_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/fed5a73cb47ec126-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/fed5a73cb47ec126-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/chicago/09843312-1E57-433B-8763-270DE66D4E6C_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/998c088e695e746d-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/998c088e695e746d-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/chicago/11D4D2D1-0732-4D1D-964E-5A487ECA49C0_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/beb7fc72cb821926-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/beb7fc72cb821926-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/chicago/14425AD6-339D-48A6-A19E-9726B6D490E4_1_102_o.jpeg": {
+    "height": 2048,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/3f454d1b3b4d7e83-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1280,
+        "path": "/assets/photo-previews/3f454d1b3b4d7e83-1280.jpg",
+        "width": 960
+      }
+    ],
+    "width": 1536
+  },
+  "/images/us_travel/chicago/F431A3FC-DB32-42D4-AA55-3F356BE60BA8_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/f4abd8261b754127-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/f4abd8261b754127-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/deathvalley/155BAFD7-6D0D-470F-AB9E-A37D7471CAF9_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/176437987941af9e-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/176437987941af9e-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/deathvalley/6F70C3FC-68DB-465B-9AA2-CDB735559C62_1_105_c.jpeg": {
+    "height": 724,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/1368835cd0f48a3e-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 724,
+        "path": "/assets/photo-previews/1368835cd0f48a3e-1086.jpg",
+        "width": 1086
+      }
+    ],
+    "width": 1086
+  },
+  "/images/us_travel/deathvalley/772758BC-78C2-437C-A612-8E6688BD7363_1_105_c.jpeg": {
+    "height": 724,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/bd900170cbfa713e-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 724,
+        "path": "/assets/photo-previews/bd900170cbfa713e-1086.jpg",
+        "width": 1086
+      }
+    ],
+    "width": 1086
+  },
+  "/images/us_travel/deathvalley/83790CF1-60E6-4310-8C94-3C5EFDF622F2_1_102_o.jpeg": {
+    "height": 1536,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/52e73f5c67cb1eab-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 960,
+        "path": "/assets/photo-previews/52e73f5c67cb1eab-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 2048
+  },
+  "/images/us_travel/deathvalley/8C9AB977-C79B-4C05-B618-56BF5CD2CD7F_1_102_o.jpeg": {
+    "height": 1536,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/ffc32f4dae90f73b-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 960,
+        "path": "/assets/photo-previews/ffc32f4dae90f73b-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 2048
+  },
+  "/images/us_travel/grandcanyon/9EC9280F-828B-491B-A641-AED529F421D0_1_105_c.jpeg": {
+    "height": 886,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/480eb373ee62c996-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 886,
+        "path": "/assets/photo-previews/480eb373ee62c996-886.jpg",
+        "width": 886
+      }
+    ],
+    "width": 886
+  },
+  "/images/us_travel/grandcanyon/IMG_8098.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/a6eea327325aca24-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/a6eea327325aca24-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/grandcanyon/IMG_8101.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/056282180d8ec1f4-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/056282180d8ec1f4-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/grandcanyon/IMG_8112.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/1068fd3c6070d2b1-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/1068fd3c6070d2b1-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/grandcanyon/IMG_8115.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/450e00212ff929ba-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/450e00212ff929ba-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/great_smoky_mountains/0B8D2B10-82D5-438E-ACB7-815586405680_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/1c85f65db7ebf07f-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/1c85f65db7ebf07f-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/great_smoky_mountains/1499E5B2-D01F-405D-86AE-1365B7A72E20_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/9ac7a983f892554f-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/9ac7a983f892554f-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/great_smoky_mountains/49A1D2CA-FA6A-4506-8EF7-1F23C3F6E54E_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/a72a7f6b53545687-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/a72a7f6b53545687-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/great_smoky_mountains/6EF069B6-95F3-49FA-A888-7A8313CF3AB1_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/213d9cf3237d9c48-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/213d9cf3237d9c48-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/joshuatree/0BD7ACAF-F037-4C43-A275-C79E7C1875A3_1_105_c.jpeg": {
+    "height": 724,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/f8931264100f4d0f-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 724,
+        "path": "/assets/photo-previews/f8931264100f4d0f-1086.jpg",
+        "width": 1086
+      }
+    ],
+    "width": 1086
+  },
+  "/images/us_travel/joshuatree/1FB965D2-36F8-4C1D-AABA-74AFE5431E6F_1_105_c.jpeg": {
+    "height": 724,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/6d9423b3aca08f41-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 724,
+        "path": "/assets/photo-previews/6d9423b3aca08f41-1086.jpg",
+        "width": 1086
+      }
+    ],
+    "width": 1086
+  },
+  "/images/us_travel/joshuatree/A9A5DE70-2FBA-4DFB-B683-E97BB1586905_1_105_c.jpeg": {
+    "height": 724,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/3ccfdcbac190978f-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 724,
+        "path": "/assets/photo-previews/3ccfdcbac190978f-1086.jpg",
+        "width": 1086
+      }
+    ],
+    "width": 1086
+  },
+  "/images/us_travel/keywest/1A7A91C9-9747-4161-A82C-0911166D244E_1_105_c.jpeg": {
+    "height": 769,
+    "sources": [
+      {
+        "height": 481,
+        "path": "/assets/photo-previews/8ce3dbe50badd9aa-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 769,
+        "path": "/assets/photo-previews/8ce3dbe50badd9aa-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/keywest/4B9233BA-C28C-48B9-87F5-4F90E3EB689A_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/854c9f6a195e706d-640.jpg",
+        "width": 481
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/854c9f6a195e706d-1024.jpg",
+        "width": 769
+      }
+    ],
+    "width": 769
+  },
+  "/images/us_travel/keywest/63AF1E1A-4F84-439E-807F-25510D222E7D_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/b65a8118e643bc75-640.jpg",
+        "width": 481
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/b65a8118e643bc75-1024.jpg",
+        "width": 769
+      }
+    ],
+    "width": 769
+  },
+  "/images/us_travel/keywest/D900B6D9-C401-4604-9172-3CC8C0F03E3C_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/107009462680d493-640.jpg",
+        "width": 481
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/107009462680d493-1024.jpg",
+        "width": 769
+      }
+    ],
+    "width": 769
+  },
+  "/images/us_travel/moab/IMG_8023.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/4eabff27a0bbc99a-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/4eabff27a0bbc99a-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/moab/IMG_8035.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/6b7135edebfbced0-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/6b7135edebfbced0-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/moab/IMG_8036.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/28a52522ee9c9a8d-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/28a52522ee9c9a8d-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/moab/IMG_8039.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/cdcbb9f4ba770bc1-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/cdcbb9f4ba770bc1-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/moab/IMG_8040.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/63babbfd76c3f9a7-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/63babbfd76c3f9a7-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/moab/IMG_8042.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/4b1ba103d64615b0-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/4b1ba103d64615b0-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/moab/IMG_8052.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/df5bc8052e571c51-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/df5bc8052e571c51-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/niagara/A855537A-DE40-48D6-8847-82AAE79609B6_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/b68a3ad05a008245-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/b68a3ad05a008245-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/niagara/DEBD95BB-FAA8-488E-AEE0-869644627060_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/8879952822944de7-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/8879952822944de7-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/picturedrock/1338568B-D46A-4F8A-BB6A-5FB5BDA57CE9_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/9c0c854006d87833-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/9c0c854006d87833-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/picturedrock/39EE7A93-FB96-4606-87BA-638A1E5618AE_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/2ede2f5d05cf0285-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/2ede2f5d05cf0285-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/picturedrock/3B542369-9D9C-4383-8E53-678F65511513_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/87636a3e0c5148f3-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/87636a3e0c5148f3-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/picturedrock/81E921B2-7069-4E4D-84F3-37078687A813_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/d21db1720a56bb91-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/d21db1720a56bb91-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/picturedrock/B5B593C9-4180-4D61-872A-36D7464271E3_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/a185420afe56e989-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/a185420afe56e989-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/rockymountain/IMG_8128.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/7f9b1738d311fe6a-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/7f9b1738d311fe6a-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/rockymountain/IMG_8130.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/9f10a50e41cc0fb8-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/9f10a50e41cc0fb8-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/sequoia/0D5BACE5-D0C4-4A48-A1E5-008EA0B31C57.jpeg": {
+    "height": 4032,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/e5dc905505f7b479-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1280,
+        "path": "/assets/photo-previews/e5dc905505f7b479-1280.jpg",
+        "width": 960
+      }
+    ],
+    "width": 3024
+  },
+  "/images/us_travel/sequoia/7B2E2205-F288-4326-89FA-8355DCECEC48.jpeg": {
+    "height": 5712,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/4fa3da810fe09e3f-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1280,
+        "path": "/assets/photo-previews/4fa3da810fe09e3f-1280.jpg",
+        "width": 960
+      }
+    ],
+    "width": 4284
+  },
+  "/images/us_travel/sequoia/DSC_0030.jpeg": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/9e26b9b603f93311-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/9e26b9b603f93311-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/us_travel/shenandoah/508A918D-209B-4974-B732-7D419D22AD60_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/de205cc3055884ff-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/de205cc3055884ff-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/shenandoah/9ECED09D-EB05-47B2-9E63-5042B7FF594F_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/a24a5c0972431592-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/a24a5c0972431592-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/shenandoah/A8B3C3DC-00DC-405E-A168-0C94A87A9071_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/fab8dc08aa7ef9b5-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/fab8dc08aa7ef9b5-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/yellowstone/ED15986E-438C-4115-9894-0DC27455706E.JPEG": {
+    "height": 1440,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/2088ca07d4a1a6fe-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 1280,
+        "path": "/assets/photo-previews/2088ca07d4a1a6fe-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1440
+  },
+  "/images/us_travel/yellowstone/IMG_7920.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/75d06e651c1896f0-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/75d06e651c1896f0-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7926.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/1b67bbc0c1953d84-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/1b67bbc0c1953d84-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7929.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/c640ea82803d5838-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/c640ea82803d5838-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7930.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/799c2a1a7d9bcb2d-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/799c2a1a7d9bcb2d-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7931.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/b0b31b178a2f13cd-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/b0b31b178a2f13cd-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7936.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/8ad1326e4ad12bbf-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/8ad1326e4ad12bbf-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7940.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/fa5ce86b2a47dca1-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/fa5ce86b2a47dca1-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7965.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/72a729d9ebcf9424-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/72a729d9ebcf9424-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7967.JPEG": {
+    "height": 4000,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/ae7f320cd99c746e-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/ae7f320cd99c746e-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 6000
+  },
+  "/images/us_travel/yellowstone/IMG_7986.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/dc18d2f0deefc3da-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/dc18d2f0deefc3da-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7993.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/ff2dbe3dbf8c90ca-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/ff2dbe3dbf8c90ca-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yellowstone/IMG_7997.JPEG": {
+    "height": 1080,
+    "sources": [
+      {
+        "height": 427,
+        "path": "/assets/photo-previews/bd8ff996cea53446-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 853,
+        "path": "/assets/photo-previews/bd8ff996cea53446-1280.jpg",
+        "width": 1280
+      }
+    ],
+    "width": 1620
+  },
+  "/images/us_travel/yosemite/741D9DF6-29A4-430A-BF4C-3F593EB820C6_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/24494759efd12252-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/24494759efd12252-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/yosemite/83B113EC-7D2C-4281-B1EA-534CF4F78665_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/336ee67b5a7f5ab4-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/336ee67b5a7f5ab4-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/yosemite/8681EBAA-198D-4258-BC21-506133BC17B6_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/837ac3837ac28617-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/837ac3837ac28617-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/yosemite/AB1BD295-C980-41C1-829D-445F9B686915_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/77d6d70a784263f6-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/77d6d70a784263f6-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/yosemite/ABA3B062-D493-40AF-81A4-55FCFBD8D716_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/51671c8378b78bc4-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/51671c8378b78bc4-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/zion/003E7683-36E0-4676-8DC8-ECC665A0C40B_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/ad41d80ea195ade2-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/ad41d80ea195ade2-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/zion/122221D4-05D7-4FA3-9FC5-5612242B9BE4_1_105_c.jpeg": {
+    "height": 768,
+    "sources": [
+      {
+        "height": 480,
+        "path": "/assets/photo-previews/f989016d2d838f1c-640.jpg",
+        "width": 640
+      },
+      {
+        "height": 768,
+        "path": "/assets/photo-previews/f989016d2d838f1c-1024.jpg",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
+  "/images/us_travel/zion/689BF4BD-CF4F-47BF-8BAA-B75C92CE4321_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/3cf7e1ddf478d6a0-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/3cf7e1ddf478d6a0-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/zion/A246327D-8D2E-4904-B77B-55596F9C85A4_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/7ff9fef94f8dfc98-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/7ff9fef94f8dfc98-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  },
+  "/images/us_travel/zion/EA292F82-D8DE-4F1E-8EAF-438AB7865B85_1_105_c.jpeg": {
+    "height": 1024,
+    "sources": [
+      {
+        "height": 640,
+        "path": "/assets/photo-previews/27067c738f17367d-640.jpg",
+        "width": 480
+      },
+      {
+        "height": 1024,
+        "path": "/assets/photo-previews/27067c738f17367d-1024.jpg",
+        "width": 768
+      }
+    ],
+    "width": 768
+  }
+}

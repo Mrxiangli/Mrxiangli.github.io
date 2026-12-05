@@ -20,6 +20,34 @@
   var narrowGallery = window.matchMedia("(max-width: 600px)");
   var grid = document.getElementById("travel-album-grid");
   var bounds;
+  var storageKey = "photography-gallery-state";
+  var saved = window.history.state && window.history.state.travelGallery;
+  var currentUrl = new URL(window.location.href);
+  if (currentUrl.searchParams.get("return") === "1") {
+    try { saved = JSON.parse(window.sessionStorage.getItem(storageKey)) || saved; } catch (error) { /* Storage can be disabled. */ }
+    currentUrl.searchParams.delete("return");
+    try { window.history.replaceState(window.history.state, "", currentUrl.href); } catch (error) { /* Browsing still works without history access. */ }
+  }
+  if (saved && typeof saved === "object") {
+    if (Number.isInteger(saved.page)) page = Math.max(0, Math.min(pages - 1, saved.page));
+    if (Number.isInteger(saved.selected) && saved.selected >= 0 && saved.selected < cards.length) selected = saved.selected;
+    mobileMapOpen = saved.mobileMapOpen === true;
+  }
+
+  function saveState() {
+    var state = { page: page, selected: selected, mobileMapOpen: mobileMapOpen, scrollY: window.scrollY };
+    try { window.sessionStorage.setItem(storageKey, JSON.stringify(state)); } catch (error) { /* Optional enhancement. */ }
+    try { window.history.replaceState(Object.assign({}, window.history.state, { travelGallery: state }), ""); } catch (error) { /* Optional enhancement. */ }
+  }
+  window.addEventListener("pagehide", saveState);
+  cards.forEach(function (card) { card.addEventListener("click", saveState); });
+  if (saved && Number.isFinite(saved.scrollY) && saved.scrollY >= 0) {
+    function restoreScroll() {
+      requestAnimationFrame(function () { requestAnimationFrame(function () { window.scrollTo(0, saved.scrollY); }); });
+    }
+    if (document.readyState === "complete") restoreScroll();
+    else window.addEventListener("load", restoreScroll, { once: true });
+  }
 
   function renderPage() {
     var columns = narrowGallery.matches ? 2 : 3;
@@ -52,6 +80,7 @@
   function changePage(offset) {
     page = Math.max(0, Math.min(pages - 1, page + offset));
     renderPage();
+    saveState();
     // Keep keyboard focus usable when the clicked end-page button is disabled.
     if (document.activeElement === previous && previous.disabled) next.focus();
     if (document.activeElement === next && next.disabled) previous.focus();
@@ -81,11 +110,13 @@
     var popup = document.createElement("a");
     popup.href = card.href;
     popup.textContent = card.dataset.title;
+    popup.addEventListener("click", saveState);
     marker.bindPopup(popup);
     marker.on("click", function () {
       selected = index;
       page = Math.floor(index / pageSize);
       renderPage();
+      saveState();
       selectionStatus.textContent = card.dataset.title;
       // The selected card is directly below the optional map on small screens.
       if (mobile.matches) card.focus({ preventScroll: true });
@@ -96,6 +127,7 @@
   });
 
   if (markers.length) bounds = L.featureGroup(markers).getBounds();
+  renderPage();
   function showAllPlaces() {
     if (bounds) map.fitBounds(bounds, { padding: [25, 25], maxZoom: 5, animate: false });
   }
@@ -104,6 +136,7 @@
   reset.addEventListener("click", function () {
     selected = -1;
     renderPage();
+    saveState();
     map.closePopup();
     showAllPlaces();
   });
@@ -122,6 +155,7 @@
   mapToggle.addEventListener("click", function () {
     mobileMapOpen = !mobileMapOpen;
     updateMapLayout();
+    saveState();
   });
   mobile.addEventListener("change", updateMapLayout);
   if (window.ResizeObserver) {

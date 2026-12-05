@@ -1,8 +1,19 @@
 /* _sass/album.scss */
 
+.album-layout {
+  .album-container { float: none; width: 100%; margin: 0; padding: 0; }
+  .photo-album-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid #dce3de; }
+  .photo-album-header .page__title { margin: 0; }
+  .photo-album-header .travel-control { flex-shrink: 0; text-decoration: none; }
+  @media (max-width: 600px) {
+    .photo-album-header { align-items: flex-start; flex-direction: column; gap: 0.75rem; }
+  }
+}
+
 /* Masonry columns preserve the entire image, including on hover.
    Scope these rules above the legacy shared gallery styles in specificity. */
 .album-layout .photo-gallery {
+  margin-top: 0;
   display: block;
   column-count: 3;
   column-gap: 16px;

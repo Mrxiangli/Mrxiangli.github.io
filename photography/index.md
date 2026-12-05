@@ -33,8 +33,9 @@ title: Photography & Life
       {% for album in site.data.map_locations %}
       {% assign cover_width = album.image_width | default: 3 %}
       {% assign cover_height = album.image_height | default: 2 %}
+      {% assign preview = site.data.photo_previews[album.image] %}
       <a href="{{ album.link | relative_url }}" class="travel-album" style="--photo-ratio: {{ cover_width | times: 1.0 | divided_by: cover_height }}" data-lat="{{ album.lat }}" data-lng="{{ album.lng }}" data-title="{{ album.title | escape }}">
-        <div class="travel-album-image"><img src="{{ album.image | relative_url }}" alt="" loading="lazy" width="{{ album.image_width | default: 3 }}" height="{{ album.image_height | default: 2 }}"></div>
+        <div class="travel-album-image"><img src="{% if preview %}{{ preview.sources.first.path | relative_url }}{% else %}{{ album.image | relative_url }}{% endif %}" {% if preview %}srcset="{% for source in preview.sources %}{{ source.path | relative_url }} {{ source.width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}" sizes="(max-width: 600px) 60vw, (max-width: 900px) 40vw, 32vw"{% endif %} alt="" loading="lazy" decoding="async" width="{{ cover_width }}" height="{{ cover_height }}"></div>
         <div class="travel-album-caption"><h3>{{ album.title }}</h3><span aria-hidden="true">↗</span></div>
       </a>
       {% endfor %}

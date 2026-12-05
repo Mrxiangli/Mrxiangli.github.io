@@ -14,8 +14,10 @@ permalink: /assets/photos.json
   {% endfor %}
 
   {% for file in image_files %}
+    {% assign preview = site.data.photo_previews[file.path] %}
     {
-      "path": "{{ file.path }}"
+      "path": {{ file.path | jsonify }},
+      "preview": {{ preview | jsonify }}
     }{% unless forloop.last %},{% endunless %}
   {% endfor %}
 ]
