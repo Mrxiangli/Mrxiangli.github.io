@@ -1,5 +1,51 @@
 /* _sass/album.scss */
 
+/* The album viewer preserves the entire image, including on hover.
+   Scope these rules above the legacy shared gallery styles in specificity. */
+.album-layout .photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: auto;
+  grid-auto-flow: row;
+  align-items: start;
+  gap: 16px;
+
+  .photo {
+    aspect-ratio: auto;
+    height: auto;
+    min-width: 0;
+    grid-column: auto;
+    grid-row: auto;
+    overflow: visible;
+    background: transparent;
+    box-shadow: none;
+    transform: none;
+  }
+
+  .photo a { height: auto; }
+
+  .photo img,
+  .photo:hover img,
+  .photo img:hover {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 3px;
+    box-shadow: none;
+    transform: none;
+  }
+
+  .photo a:focus-visible { outline: 2px solid #3b6d61; outline-offset: 4px; }
+}
+
+@media (max-width: 900px) {
+  .album-layout .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .album-layout .photo-gallery { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* 1. LAYOUT & CONTAINER */
 .album-container {
     width: 100%;
