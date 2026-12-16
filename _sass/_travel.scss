@@ -5,24 +5,22 @@
   font-size: 16px;
   line-height: 1.6;
   background: var(--site-bg);
-  #main { max-width: 1280px; padding-left: 2rem; padding-right: 2rem; }
-  #main { margin-top: 2.5rem; }
-  .page { float: none; width: 100%; padding: 0; margin: 0; }
-  .page__title { font-family: var(--site-heading); font-size: 40px; font-weight: 400; color: var(--site-ink); letter-spacing: -0.045em; line-height: 1.15; margin-bottom: 0.6rem; }
-  [hidden] { display: none !important; }
+  .page__title { margin-bottom: 2rem; }
   .travel-explorer { display: grid; grid-template-columns: minmax(240px, 0.85fr) minmax(0, 2.6fr); gap: 2.25rem; align-items: start; }
   .travel-map-panel, .travel-albums { min-width: 0; }
   .travel-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 44px; margin-bottom: 0.8rem; border-top: 1px solid var(--site-line); padding-top: 0.5rem; }
-  .travel-panel-heading h2 { border: 0; padding: 0; margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--site-muted); }
+  .travel-panel-heading h2 { border: 0; padding: 0; margin: 0; font: 600 12px/1.5 var(--site-sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--site-muted); }
   .travel-count { color: var(--site-muted); font-size: 12px; white-space: nowrap; }
   .travel-hint { color: var(--site-muted); font-size: 12px; line-height: 1.8; margin: 1rem 0 0; }
-  #photo-map { height: 340px; width: 100%; margin: 0; border: 0; border-radius: 3px; box-shadow: none; background: var(--site-surface); }
+  #photo-map { height: 240px; width: 100%; margin: 0; border: 0; border-radius: 3px; box-shadow: none; background: var(--site-surface); }
   .travel-map-dot { display: grid; place-items: center; background: transparent; border: 0; }
   .travel-map-dot span { width: 10px; height: 10px; border: 2px solid #fff; border-radius: 50%; background: var(--site-accent); box-shadow: 0 0 0 1px rgba(39, 74, 65, 0.2); transition: transform 160ms ease, background 160ms ease; }
   .travel-map-dot:hover span, .travel-map-dot.is-selected span, .travel-map-dot:focus-visible span { transform: scale(1.5); background: var(--site-accent-hover); }
   .leaflet-control-zoom { border: 1px solid var(--site-line); box-shadow: none; border-radius: 4px; overflow: hidden; }
   .leaflet-control-zoom a { color: var(--site-accent); }
   .leaflet-control-attribution { font-size: 9px; }
+  .travel-map-panel { position: sticky; top: calc(var(--header) + 1rem); }
+  .travel-map-panel .leaflet-container { z-index: 1; }
   /* Without JavaScript all albums remain visible in a conventional grid. */
   .travel-album-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .travel-album-row { grid-column: 1 / -1; display: flex; align-items: start; gap: 1.2rem; }
@@ -41,7 +39,7 @@
   .travel-control:hover:enabled { background: var(--site-surface); }
   .travel-control:disabled { color: #929c96; cursor: default; }
   .travel-control:focus-visible, .travel-album:focus-visible, .travel-map-dot:focus-visible { outline: 2px solid var(--site-accent); outline-offset: 5px; }
-  #travel-map-reset { border: 0; border-radius: 3px; padding: 0 0.25rem; font-size: 12px; }
+  #travel-map-reset { min-height: 34px; border: 0; border-radius: 3px; padding: 0 0.25rem; font-size: 12px; }
   .travel-pagination { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; padding-top: 1rem; border-top: 1px solid var(--site-line); }
   .travel-pagination .travel-control { border: 0; padding: 0.35rem 0.5rem; }
   #travel-previous::before { content: "←"; margin-right: 0.6rem; }
@@ -51,12 +49,11 @@
 
   @media (max-width: 1100px) { .travel-explorer { gap: 1.5rem; } }
   @media (max-width: 900px) {
-    #main { margin-top: 1.75rem; }
     .travel-explorer { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
     #photo-map { height: 300px; }
+    .travel-map-panel { position: static; }
   }
   @media (max-width: 600px) {
-    #main { padding-left: 1.25rem; padding-right: 1.25rem; }
     .page__title { font-size: 34px; }
     .travel-album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .travel-album-row { gap: 0.85rem; }

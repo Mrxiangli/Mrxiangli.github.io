@@ -1,6 +1,9 @@
 ---
 title: "Deep-Reproducer: From Paper Understanding to Code Generation"
 collection: publications
+figure: /assets/images/publications/deepre.webp
+figure_alt: "Deep-Reproducer builds a memory bank from a paper and related research to guide code generation and debugging."
+short_venue: NeurIPS DL4C
 date: 2025-9-25   
 venue: '39th Conference on Neural Information Processing Systems (NeurIPS 2025, DL4C), San Diego, CA, USA'
 paperurl: 'https://openreview.net/forum?id=zw2DpSxnXn'

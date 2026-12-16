@@ -1,6 +1,10 @@
 ---
 title: "DAG-based Task Orchestration for Edge Computing"
 collection: publications
+figure: /assets/images/publications/ibdash.webp
+figure_alt: "IBDASH profiles edge devices and schedules tasks based on their dependencies, predicted run time, and failure risk."
+short_venue: SRDS
+pdf: /files/ibdash-srds22.pdf
 date: 2022-6-1   
 venue: '41st International Symposium on Reliable Distributed Systems (SRDS 2022), Vienna, Austria'
 paperurl: 'https://arxiv.org/abs/2301.09278'

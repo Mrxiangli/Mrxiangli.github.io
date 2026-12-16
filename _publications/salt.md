@@ -1,9 +1,14 @@
 ---
 title: "Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving"
 collection: publications
-# Acceptance month used for sorting; the site displays only the year.
+figure: /assets/images/publications/salt.webp
+figure_alt: "SALT trains shared centroids, fine-tunes tenant-specific residuals, and swaps residuals while keeping centroids in GPU memory."
+# Sort by acceptance month and display the conference year.
 date: 2026-12-01
-venue: '41st AAAI Conference on Artificial Intelligence (AAAI 2027)'
+year: 2027
+selected: true
+short_venue: AAAI
+venue: '41st AAAI Conference on Artificial Intelligence (AAAI 2027), Montréal, Canada'
 paperurl: 'https://arxiv.org/abs/2608.03579'
 codeurl: ''
 authors: Xiang Li, Pengcheng Wang, Huazheng Wang, Saurabh Bagchi

@@ -1,6 +1,10 @@
 ---
 title: "HopTrack: A Real-time Multi-Object Tracking System for Embedded Devices"
 collection: publications
+figure: /assets/images/publications/hoptrack.webp
+figure_alt: "HopTrack alternates between Hop Fuse and Hop Update to track objects across video frames."
+short_venue: arXiv
+type: preprint
 date: 2024-11-1   
 venue: 'arXiv Preprint'
 paperurl: 'https://arxiv.org/abs/2411.00608'

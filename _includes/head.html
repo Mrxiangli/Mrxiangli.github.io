@@ -1,21 +1,20 @@
-{% include base_path %}
-
 <meta charset="utf-8">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fdfcf8">
 {% include seo.html %}
-
-<link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
-
-<!-- http://t.co/dKP3o1e -->
-<meta name="HandheldFriendly" content="True">
-<meta name="MobileOptimized" content="320">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<link rel="preload" href="{{ '/assets/fonts/source-serif-4-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/inter-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <script>
-  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  document.documentElement.className = 'js';
+  try {
+    if (localStorage.getItem('site-lang') === 'zh') document.documentElement.lang = 'zh';
+  } catch (error) { /* Language changes still work without storage. */ }
 </script>
-
-<!-- For all browsers -->
-<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
-
-<meta http-equiv="cleartype" content="on">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<script defer src="{{ '/assets/js/custom.js' | relative_url }}"></script>
+{% if page.body_class == 'travel-layout' %}
+<link rel="stylesheet" href="{{ '/assets/map/leaflet.css' | relative_url }}">
+<script defer src="{{ '/assets/map/leaflet.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/map/topojson-client.min.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/travel-gallery.js' | relative_url }}"></script>
+{% endif %}

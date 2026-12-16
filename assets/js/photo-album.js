@@ -27,7 +27,7 @@
     container.setAttribute("aria-busy", "false");
   }
 
-  var folder = new URLSearchParams(window.location.search).get("folder");
+  var folder = config.folder || new URLSearchParams(window.location.search).get("folder");
   if (!folder) { message("Choose an album from the gallery.", "请从相册列表中选择相册。"); return; }
   var target = normalize(folder);
   var album = config.albums.find(function (entry) {
@@ -36,8 +36,39 @@
   });
   var title = album ? album.title : target.split("/").pop().replace(/_/g, " ").replace(/\b\w/g, function (letter) { return letter.toUpperCase(); });
   var titleEl = document.querySelector(".page__title");
-  if (titleEl) titleEl.textContent = title;
-  document.title = title + " — Photography & Life";
+  if (titleEl && !config.folder) titleEl.textContent = title;
+  if (!config.folder) document.title = title + " — Photography & Life";
+
+  function enableViewer(links) {
+    var dialog = document.getElementById("photo-viewer");
+    if (!dialog.showModal) return;
+    var image = dialog.querySelector("img");
+    var current;
+    function show(index) {
+      current = (index + links.length) % links.length;
+      var link = links[current];
+      image.alt = link.querySelector("img").alt;
+      image.src = link.href;
+      dialog.querySelector(".viewer-original").href = link.href;
+      dialog.querySelector("#photo-number").textContent = (current + 1) + " / " + links.length;
+    }
+    links.forEach(function (link, index) {
+      link.addEventListener("click", function (event) {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        show(index);
+        dialog.showModal();
+      });
+    });
+    dialog.querySelector(".viewer-previous").addEventListener("click", function () { show(current - 1); });
+    dialog.querySelector(".viewer-next").addEventListener("click", function () { show(current + 1); });
+    dialog.querySelector(".viewer-close").addEventListener("click", function () { dialog.close(); });
+    dialog.addEventListener("click", function (event) { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowLeft") show(current - 1);
+      if (event.key === "ArrowRight") show(current + 1);
+    });
+  }
 
   fetch(config.photosUrl)
     .then(function (response) {
@@ -78,7 +109,7 @@
       });
       container.replaceChildren(fragment);
       container.setAttribute("aria-busy", "false");
-      if (typeof LuminousGallery !== "undefined") new LuminousGallery(container.querySelectorAll(".gallery-link"));
+      enableViewer(container.querySelectorAll(".gallery-link"));
     })
     .catch(function () { message("Photos could not load. Please refresh to try again.", "照片加载失败，请刷新重试。"); });
 }());

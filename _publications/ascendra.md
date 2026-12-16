@@ -1,6 +1,10 @@
 ---
 title: "PaceServe: Priority-Adaptive Coordinated Execution for LLM Inference Tasks"
 collection: publications
+figure: /assets/images/publications/paceserve.webp
+figure_alt: "The PaceServe controller coordinates low-priority and high-priority schedulers."
+selected: true
+short_venue: Middleware
 date: 2026-08-28   
 venue: '27th ACM International Conference on Middleware (Middleware 2026), Tarragona, Spain'
 equal_contribution: true

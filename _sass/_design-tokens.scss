@@ -1,14 +1,35 @@
-/* Shared palette and typography for the academic and photography pages. */
+@font-face {
+  font-family: Inter;
+  src: url("../fonts/inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("../fonts/source-serif-4-latin.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ma Shan Zheng";
+  src: url("../fonts/ma-shan-zheng-name.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+674E, U+60F3;
+}
+
 :root {
-  --site-bg: #fafbf8;
-  --site-surface: #eef3ed;
-  --site-ink: #253b32;
-  --site-text: #35463d;
-  --site-muted: #607066;
-  --site-accent: #2e6652;
-  --site-accent-hover: #1d4939;
-  --site-line: #dce5dc;
-  --site-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --site-heading: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
+  --site-bg: #fdfcf8;
+  --site-surface: #edf3ef;
+  --site-ink: #172f2d;
+  --site-text: #303e3d;
+  --site-muted: #5b6d6b;
+  --site-accent: #10695d;
+  --site-accent-hover: #923b25;
+  --site-line: #d7dfda;
+  --site-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --site-heading: "Source Serif 4", Georgia, "Songti SC", SimSun, serif;
   --site-radius: 6px;
+  --measure: 1056px;
+  --gutter: 6vw;
+  --header: 78px;
 }

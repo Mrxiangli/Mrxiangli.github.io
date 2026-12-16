@@ -11,7 +11,6 @@
   var next = document.getElementById("travel-next");
   var status = document.getElementById("travel-page-status");
   var selectionStatus = document.getElementById("travel-selection-status");
-  var map = window.photoMap;
   var markers = [];
   var mapPanel = document.getElementById("travel-map-panel");
   var mapToggle = document.getElementById("travel-map-toggle");
@@ -91,11 +90,34 @@
   narrowGallery.addEventListener("change", renderPage);
   renderPage();
 
-  if (!map || !window.L) {
+  function mapUnavailable() {
     document.getElementById("travel-map-error").hidden = false;
     document.getElementById("photo-map").hidden = true;
+    document.getElementById("travel-map-reset").hidden = true;
+  }
+  if (!window.L || !window.topojson) {
+    mapUnavailable();
     return;
   }
+
+  var mapElement = document.getElementById("photo-map");
+  var map = L.map(mapElement, {
+    scrollWheelZoom: false, zoomSnap: 0.25, zoomDelta: 0.5,
+    minZoom: 2, maxZoom: 9, zoomControl: false,
+    maxBounds: [[15, -135], [58, -55]]
+  }).setView([37.8, -96], 4);
+  L.control.zoom({ position: "bottomright" }).addTo(map);
+  // The album locations and the map are both served locally.
+  fetch(mapElement.dataset.states)
+    .then(function (response) { return response.json(); })
+    .then(function (atlas) {
+      L.geoJSON(topojson.feature(atlas, atlas.objects.states), {
+        interactive: false,
+        style: { color: "#fdfcf8", weight: 1, fillColor: "#bed3c9", fillOpacity: 1 },
+        attribution: '<a href="https://github.com/topojson/us-atlas">U.S. Atlas</a>'
+      }).addTo(map);
+    })
+    .catch(mapUnavailable);
 
   cards.forEach(function (card, index) {
     var lat = Number(card.dataset.lat);

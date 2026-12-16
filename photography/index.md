@@ -4,10 +4,8 @@ author_profile: false
 body_class: travel-layout
 permalink: /photography/
 title: Photography & Life
+title_zh: 摄影与生活
 ---
-
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <button id="travel-map-toggle" class="travel-control" type="button" aria-expanded="false" aria-controls="travel-map-panel" hidden>
   <span class="lang-en">Show map</span><span class="lang-zh">显示地图</span>
@@ -19,7 +17,7 @@ title: Photography & Life
       <h2 id="travel-map-heading"><span class="lang-en">On the map</span><span class="lang-zh">旅行足迹</span></h2>
       <button id="travel-map-reset" class="travel-control" type="button" hidden><span class="lang-en">Reset view</span><span class="lang-zh">重置视图</span></button>
     </div>
-    <div id="photo-map" class="styled-map" aria-label="Photo locations"></div>
+    <div id="photo-map" data-states="{{ '/assets/map/states-10m.json' | relative_url }}" class="styled-map" aria-label="Photo locations"></div>
     <p class="travel-hint"><span class="lang-en">A collection of places, near and far.<br>Choose a dot to explore an album.</span><span class="lang-zh">远近之间，皆是风景。<br>点击圆点，探索相册。</span></p>
     <p id="travel-map-error" class="travel-hint" hidden><span class="lang-en">The map is unavailable. You can still browse every album.</span><span class="lang-zh">地图暂时不可用，您仍可浏览所有相册。</span></p>
   </section>
@@ -49,23 +47,3 @@ title: Photography & Life
   </section>
 </div>
 <noscript><p>Enable JavaScript to use the interactive map and album pagination. All albums are listed above.</p></noscript>
-
-<script>
-  if (window.L) {
-  var photoMap = L.map('photo-map', {
-    scrollWheelZoom: false,
-    zoomSnap: 0.25,
-    zoomDelta: 0.5,
-    zoomControl: false
-  }).setView([37.8, -96], 4);
-
-  L.control.zoom({ position: 'bottomright' }).addTo(photoMap);
-
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_5l8b_1_40223dd334755b831a8a78fc', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-      subdomains: 'abcd',
-      maxZoom: 20
-  }).addTo(photoMap);
-  }
-</script>
-<script src="{{ '/assets/js/travel-gallery.js' | relative_url }}" defer></script>

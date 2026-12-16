@@ -1,6 +1,10 @@
 ---
 title: "Dynamic DAG-Application Scheduling for Multi-Tier Edge Computing in Heterogeneous Networks"
 collection: publications
+figure: /assets/images/publications/mtec.webp
+figure_alt: "M-TEC allocates dependent tasks across edge devices, servers, and the cloud based on latency, failure risk, and cost."
+short_venue: arXiv
+type: preprint
 date: 2024-9-27   
 venue: 'arXiv Preprint'
 paperurl: 'https://arxiv.org/abs/2409.10839'

@@ -1,6 +1,11 @@
 ---
 title: "Embodied Task Planning via Graph-Informed Action Generation with Large Language Models"
 collection: publications
+figure: /assets/images/publications/gig.webp
+figure_alt: "GiG turns an observation into a scene graph and retrieves past experiences to guide the next action."
+selected: true
+short_venue: ICML
+poster: /poster/gigi_poster.pdf
 date: 2026-1-26   
 # Display ahead of RGCNN without changing the publication date.
 sort_date: 2026-06-24

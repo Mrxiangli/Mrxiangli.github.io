@@ -1,16 +1,8 @@
---- 
-permalink: /photography/us_travel/
 ---
-
-<div class="photo-gallery">
-  {% assign album_path = "images/us_travel" %}
-  {% assign images = site.static_files %}
-  
-  {% for image in images %}
-    {% if image.path contains album_path %}
-      <div class="photo">
-        <img src="{{ image.path | relative_url }}" alt="{{ image.name }}">
-      </div>
-    {% endif %}
-  {% endfor %}
-</div>
+permalink: /photography/us_travel/
+body_class: album-layout
+title: U.S. Travel
+title_zh: 美国旅行
+folder: /images/us_travel
+---
+{% include album.html %}

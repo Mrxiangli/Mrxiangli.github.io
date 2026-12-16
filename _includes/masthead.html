@@ -1,38 +1,28 @@
-{% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-          <li class="masthead__menu-item lang-toggle">
-            <a href="javascript:void(0);" onclick="toggleLanguage()">
-              <span class="en-label">EN</span>
-              <span class="zh-label">中</span>
-            </a>
-          </li>
-        </ul>
-        <script>
-          function toggleLanguage() {
-            var html = document.documentElement;
-            var currentLang = html.classList.contains('lang-zh') ? 'en' : 'zh';
-            html.classList.remove('lang-en', 'lang-zh');
-            html.classList.add('lang-' + currentLang);
-            localStorage.setItem('site-lang', currentLang);
-          }
-        </script>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      {% for item in site.data.navigation.main %}
+        {% assign url = item.url %}
+        {% if item.section %}{% assign url = '/#' | append: item.section %}{% endif %}
+        <a href="{{ url | relative_url }}"
+          {% if item.section %}data-section="{{ item.section }}"{% endif %}
+          {% if page.url == '/' and item.section == 'about' %}aria-current="location"
+          {% elsif page.url contains '/publications/' and item.section == 'publications' %}aria-current="page"
+          {% elsif item.url and page.url contains item.url %}aria-current="page"{% endif %}>
+          <span class="lang-en">{{ item.title }}</span><span class="lang-zh">{{ item.title_zh }}</span>
+        </a>
+      {% endfor %}
+    </nav>
+    <div class="site-tools">
+      <button type="button" class="language-switch" id="language-switch">
+        {% include icon.html name="globe" %}
+        <span class="lang-en" lang="zh">中文</span><span class="lang-zh" lang="en">English</span>
+      </button>
+      <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false">
+        <span class="sr-only"><span class="lang-en">Menu</span><span class="lang-zh">菜单</span></span>
+        {% include icon.html name="menu" %}{% include icon.html name="close" %}
+      </button>
     </div>
   </div>
-</div>
+</header>

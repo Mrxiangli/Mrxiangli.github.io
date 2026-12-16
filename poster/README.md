@@ -1,8 +1,3 @@
-# Publications Posters
+# Publication posters
 
-Place your publication poster PDF files in this directory. 
-
-For the ICML 2026 publication, please upload your poster file as:
-`gig_poster.pdf`
-
-Once uploaded, the "Poster" button on your website will link directly to `/poster/gig_poster.pdf`.
+Store poster PDFs here and set the `poster` field in the corresponding publication record. The ICML 2026 paper in `_publications/gig.md` uses `/poster/gigi_poster.pdf`.

@@ -1,0 +1,15 @@
+<dialog class="figure-viewer" aria-labelledby="figure-description">
+  <form method="dialog" class="figure-toolbar">
+    <p id="figure-description" lang="en"></p>
+    <button class="figure-zoom" type="button" aria-pressed="false">
+      <span class="lang-en sr-only">Zoom</span><span class="lang-zh sr-only">缩放</span>
+      {% include icon.html name="zoom" %}
+    </button>
+    <button autofocus>
+      <span class="lang-en sr-only">Close figure</span><span class="lang-zh sr-only">关闭图片</span>
+      {% include icon.html name="close" %}
+    </button>
+  </form>
+  <div class="figure-canvas"><img alt=""></div>
+</dialog>
+<script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>

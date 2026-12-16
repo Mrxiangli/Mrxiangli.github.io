@@ -1,6 +1,10 @@
 ---
 title: "RGCNN-nnUNet: Recurrent Group Equivariant nnU-Net for Robust Brain Tissue Segmentation on Stroke NCCT"
 collection: publications
+figure: /assets/images/publications/rgcnn.webp
+figure_alt: "RGCNN-nnUNet uses recurrent group convolutions to segment brain tissue in CT scans."
+short_venue: CMIG
+type: article
 date: 2026-6-23   
 venue: 'Journal of Computerized Medical Imaging and Graphics'
 paperurl: 'https://www.sciencedirect.com/science/article/abs/pii/S0895611126000959'

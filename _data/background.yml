@@ -1,0 +1,38 @@
+education:
+  - role: Ph.D. in Computer Engineering
+    role_zh: 计算机工程博士
+    organization: Purdue University
+    organization_zh: 普渡大学
+    dates: 2021 – Present
+    dates_zh: 2021 至今
+  - role: B.S. in Computer Engineering
+    role_zh: 计算机工程学士
+    organization: Purdue University · With Distinction
+    organization_zh: 普渡大学 · 优秀毕业生
+    dates: 2015 – 2019
+
+experience:
+  - role: AI/ML System Research Intern
+    role_zh: AI/ML 系统研究实习生
+    organization: Nokia Bell Labs, Murray Hill, New Jersey
+    organization_zh: 诺基亚贝尔实验室，新泽西州莫里山
+    dates: May 2026 – Aug 2026
+    dates_zh: 2026年5月 – 2026年8月
+  - role: ML Algorithm Intern
+    role_zh: 机器学习算法实习生
+    organization: Futurewei Technologies, San Jose, California
+    organization_zh: Futurewei Technologies，加州圣何塞
+    dates: Sep 2025 – Dec 2025
+    dates_zh: 2025年9月 – 2025年12月
+  - role: ML Research Intern
+    role_zh: 机器学习研究实习生
+    organization: Houston Methodist Research Institute, Houston, Texas
+    organization_zh: 休斯顿卫理公会研究所，德克萨斯州休斯顿
+    dates: May 2023 – Aug 2023
+    dates_zh: 2023年5月 – 2023年8月
+  - role: Software/Control Engineer
+    role_zh: 软件与控制工程师
+    organization: Cummins Inc., Columbus, Indiana
+    organization_zh: 康明斯，印第安纳州哥伦布
+    dates: Jun 2019 – Jul 2021
+    dates_zh: 2019年6月 – 2021年7月

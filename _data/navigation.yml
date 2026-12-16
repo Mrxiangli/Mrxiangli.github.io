@@ -1,4 +1,19 @@
-# main links
 main:
-  - title: '<span class="lang-en">Photography & Life</span><span class="lang-zh">摄影与生活</span>'
+  - title: About
+    title_zh: 简介
+    section: about
+  - title: News
+    title_zh: 动态
+    section: news
+  - title: Education
+    title_zh: 教育
+    section: education
+  - title: Experience
+    title_zh: 经历
+    section: experience
+  - title: Publications
+    title_zh: 论文
+    section: publications
+  - title: Photography
+    title_zh: 摄影
     url: /photography/

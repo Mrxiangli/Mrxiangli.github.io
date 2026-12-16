@@ -1,35 +1,22 @@
 ---
 permalink: /research/
+title: Research
+title_zh: 研究方向
 ---
 
-<head>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-</head>
-
-<div class="research-container">
-  
-  <div class="research-card">
-    <div class="research-header">
-      <h2 class="research-title">
-        <i class="fas fa-server research-icon"></i> 
-        Efficient LLM Serving Through Priority-based Scheduling
-      </h2>
-      <div class="research-date">Aug 2024 - Present</div>
-    </div>
-    <div class="research-desc">
-      Serving large language models can be costly due to the infrastructure requirements and ongoing operational expenses. Maximizing hardware utilization while ensuring compliance with application-specific service level agreements (SLAs) is crucial. This research focuses on optimizing GPU cluster-level system throughput while consistently meeting SLA requirements.
-    </div>
-  </div>
-  <div class="research-card">
-    <div class="research-header">
-      <h2 class="research-title">
-        <i class="fas fa-brain research-icon"></i> 
-        Low Contrast Brain CT Segmentation with Group Equivariant Network
-      </h2>
-      <div class="research-date">July 2023 - Present</div>
-    </div>
-    <div class="research-desc">
-      Non-contrast CT (NCCT) is critical for stroke diagnosis in emergencies due to its accessibility and cost-effectiveness. However, its lower soft tissue contrast and higher noise limit its use in brain tissue segmentation. To improve segmentation accuracy in NCCT, we introduce a novel 3D group equivariant network into a 3D U-Net architecture to achieve robust performance under various conditions.
-    </div>
-  </div>
-  </div>
+<section class="lang-en">
+  <h2>Scheduling requests for large language models</h2>
+  <p class="dates">Aug 2024 – Present</p>
+  <p>How can a GPU cluster serve more requests while keeping response times predictable? I study how to schedule the computation for long prompts alongside requests that are already generating tokens. <a href="{{ '/publications/ascendra/' | relative_url }}">PaceServe</a> gives urgent requests priority when they risk missing their deadline.</p>
+  <h2>Brain tissue segmentation in low-contrast CT scans</h2>
+  <p class="dates">Jul 2023 – Present</p>
+  <p>In non-contrast CT scans, noise and weak contrast can obscure the boundaries between tissues. We developed <a href="{{ '/publications/rgcnn/' | relative_url }}">RGCNN-nnUNet</a>, a network that combines recurrent group convolutions with a 3D U-Net to identify these boundaries more consistently.</p>
+</section>
+<section class="lang-zh">
+  <h2>大语言模型推理调度</h2>
+  <p class="dates">2024年8月 至今</p>
+  <p>如何让 GPU 集群在保持响应时间稳定的同时处理更多请求？我研究如何在生成新词元的同时调度长提示词的计算。当请求可能无法按时完成时，<a href="{{ '/publications/ascendra/' | relative_url }}">PaceServe</a> 会优先处理这些紧急请求。</p>
+  <h2>低对比度 CT 脑组织分割</h2>
+  <p class="dates">2023年7月 至今</p>
+  <p>在非增强 CT 图像中，噪声和低对比度使脑组织边界难以分辨。我们开发的 <a href="{{ '/publications/rgcnn/' | relative_url }}">RGCNN-nnUNet</a> 将循环群卷积与三维 U-Net 相结合，提高了组织边界识别的稳定性。</p>
+</section>

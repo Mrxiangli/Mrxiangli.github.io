@@ -1,32 +1,24 @@
-<section class="profile-intro" aria-labelledby="profile-name">
-  <div class="profile-copy">
-    <p class="profile-eyebrow"><span class="lang-en">Computer Engineering · Purdue University</span><span class="lang-zh">计算机工程 · 普渡大学</span></p>
-    <h1 id="profile-name" class="profile-name">Xiang Li <span class="profile-native-name" lang="zh">李想</span></h1>
-    <div class="profile-bio">
+<section id="about" class="profile" aria-labelledby="profile-name">
+  <div class="wrap introduction">
+    <h1 id="profile-name">Xiang Li <span class="native-name" lang="zh">李想</span></h1>
+    <img class="portrait" src="{{ site.author.avatar | relative_url }}" alt="Xiang Li" width="581" height="729" fetchpriority="high">
+    <div class="bio">
       <div class="lang-en">
-        <p>I am a Computer Engineering Ph.D. student at Purdue University advised by Professor Saurabh Bagchi, specializing in Systems for Machine Learning.</p>
-        <p>My research at the <a href="https://engineering.purdue.edu/dcsl/" target="_blank" rel="noopener">Dependable Computing System Lab</a> focuses on optimizing large language model (LLM) inference on GPU clusters and developing efficient AI solutions for resource-constrained embedded devices. During my internship at Futurewei Technologies, I worked on agent memory architectures and planning.</p>
+        <p>I’m a Ph.D. candidate in Computer Engineering at <a href="https://www.purdue.edu/">Purdue University</a>, advised by Prof. <a href="https://www.saurabhbagchi.us/">Saurabh Bagchi</a> in the <a href="https://engineering.purdue.edu/dcsl/">Dependable Computing Systems Lab</a>.</p>
+        <p>I study systems for machine learning, from speeding up large language model inference on GPU clusters to running AI on resource-constrained embedded devices. At Futurewei, I worked on memory and planning for AI agents.</p>
       </div>
       <div class="lang-zh">
-        <p>我是普渡大学计算机工程专业的博士生，专注于机器学习系统。</p>
-        <p>我在<a href="https://engineering.purdue.edu/dcsl/" target="_blank" rel="noopener">可靠计算系统实验室（DCSL）</a>的研究重点是优化 GPU 集群上的大语言模型（LLM）推理，并为资源受限的嵌入式设备开发高效的 AI 解决方案。在 Futurewei Technologies 实习期间，我参与了智能体记忆架构和规划的研究工作。</p>
+        <p>我是<a href="https://www.purdue.edu/">普渡大学</a>计算机工程专业的博士候选人，在 <a href="https://engineering.purdue.edu/dcsl/">可靠计算系统实验室（DCSL）</a>师从 <a href="https://www.saurabhbagchi.us/">Saurabh Bagchi</a> 教授。</p>
+        <p>我的研究方向是机器学习系统，主要关注如何加速 GPU 集群上的大语言模型推理，以及如何在资源受限的嵌入式设备上高效运行 AI 模型。在 Futurewei 实习期间，我还研究了智能体的记忆机制与规划方法。</p>
       </div>
     </div>
-    <ul class="profile-topics" aria-label="Research interests">
-      <li><span class="lang-en">LLM inference</span><span class="lang-zh">大模型推理</span></li>
-      <li><span class="lang-en">Agent memory</span><span class="lang-zh">智能体记忆</span></li>
-      <li><span class="lang-en">Distributed systems</span><span class="lang-zh">分布式系统</span></li>
-    </ul>
     <nav class="profile-links" aria-label="Contact and academic profiles">
-      <a class="profile-cv lang-en" href="{{ '/resume_en.pdf' | relative_url }}" download="resume_en.pdf" hreflang="en">Download CV <span aria-hidden="true">↓</span></a>
-      <a class="profile-cv lang-zh" href="{{ '/resume_zh.pdf' | relative_url }}" download="resume_zh.pdf" hreflang="zh">下载简历 <span aria-hidden="true">↓</span></a>
-      <a href="mailto:{{ site.author.email }}"><span class="lang-en">Email</span><span class="lang-zh">邮箱</span></a>
-      <a href="{{ site.author.googlescholar }}">Google Scholar</a>
-      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+      <a class="cv-link lang-en" href="{{ '/resume_en.pdf' | relative_url }}" download hreflang="en">{% include icon.html name="down" %}Download CV</a>
+      <a class="cv-link lang-zh" href="{{ '/resume_zh.pdf' | relative_url }}" download hreflang="zh">{% include icon.html name="down" %}下载简历</a>
+      <a href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %}<span class="lang-en">Email</span><span class="lang-zh">邮箱</span></a>
+      <a href="{{ site.author.googlescholar | escape }}">{% include icon.html name="scholar" %}<span class="lang-en">Google Scholar</span><span class="lang-zh">谷歌学术</span></a>
+      <a href="https://github.com/{{ site.author.github }}">{% include icon.html name="github" %}GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">{% include icon.html name="linkedin" %}LinkedIn</a>
     </nav>
-  </div>
-  <div class="profile-portrait">
-    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Xiang Li" width="581" height="729" decoding="async" fetchpriority="high">
   </div>
 </section>

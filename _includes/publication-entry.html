@@ -1,23 +1,65 @@
 {% assign paper = include.publication %}
-{% assign abstract_id = paper.url | slugify | prepend: 'abstract-' %}
-<article class="publication-entry">
-  <div class="publication-year">{{ paper.date | date: '%Y' }}</div>
+{% assign paper_year = paper.date | date: '%Y' %}
+{% assign year = paper.year | default: paper_year %}
+{% assign key = paper.slug | default: paper.url | slugify %}
+{% capture figure %}
+  {% if paper.figure %}
+    <a class="publication-figure" href="{{ paper.figure | relative_url }}">
+      <span class="sr-only"><span class="lang-en">Enlarge figure</span><span class="lang-zh">放大图片</span></span>
+      <img src="{{ paper.figure | relative_url }}" alt="{{ paper.figure_alt | default: paper.title | escape }}" lang="en" loading="lazy" decoding="async">
+      {% include icon.html name="expand" %}
+    </a>
+  {% endif %}
+{% endcapture %}
+<article class="publication{% if include.full %} paper-detail{% endif %}" data-year="{{ year }}">
+  <div class="publication-meta">
+    <div class="publication-label">
+      {% if paper.short_venue %}<span>{{ paper.short_venue }}</span>{% endif %}
+      {{ year }}
+    </div>
+    {% unless include.full %}{{ figure }}{% endunless %}
+  </div>
   <div class="publication-body">
-    <h3 class="publication-title">{{ paper.title }}</h3>
-    <p class="publication-authors">{{ paper.authors | replace: 'Xiang Li', '<strong>Xiang Li</strong>' }}</p>
-    {% if paper.equal_contribution %}<p class="publication-note"><span class="lang-en">* Equal contribution</span><span class="lang-zh">* 同等贡献</span></p>{% endif %}
-    <p class="publication-venue">{{ paper.venue }}</p>
-    <div class="publication-links">
-      {% if paper.paperurl %}<a href="{{ paper.paperurl }}"><span class="lang-en">Paper</span><span class="lang-zh">论文</span></a>{% endif %}
-      {% if paper.Abstract %}<button type="button" class="publication-abstract-toggle" aria-expanded="false" aria-controls="{{ abstract_id }}"><span class="lang-en">Abstract</span><span class="lang-zh">摘要</span></button>{% endif %}
-      {% if paper.codeurl and paper.codeurl != '' %}
-      <a href="{{ paper.codeurl }}"><span class="lang-en">Code</span><span class="lang-zh">代码</span></a>
-      {% endif %}
-    </div>
-    {% if paper.Abstract %}
-    <div class="publication-abstract" id="{{ abstract_id }}" hidden>
-      <p>{{ paper.Abstract }}</p>
-    </div>
+    {% if include.full %}
+      <h1 lang="en">{{ paper.title | escape }}</h1>
+    {% else %}
+      {% if page.url == '/' %}{% assign heading = 'h3' %}{% else %}{% assign heading = 'h2' %}{% endif %}
+      <{{ heading }} class="publication-title" lang="en"><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></{{ heading }}>
     {% endif %}
+    <p class="publication-authors" lang="en">{{ paper.authors | escape | replace: 'Xiang Li', '<strong>Xiang Li</strong>' }}</p>
+    {% if paper.equal_contribution %}<p class="contribution"><span class="lang-en">* Equal contribution</span><span class="lang-zh">* 同等贡献</span></p>{% endif %}
+    <p class="publication-venue" lang="en">{{ paper.venue | escape }}</p>
+    <div class="publication-links">
+      {% if paper.paperurl %}
+        <a href="{{ paper.paperurl | escape }}"><span class="lang-en">Paper</span><span class="lang-zh">论文</span>{% include icon.html name="external" %}</a>
+      {% endif %}
+      {% if paper.Abstract and include.full != true %}
+        <button type="button" aria-expanded="false" aria-controls="abstract-{{ key }}"><span class="lang-en">Abstract</span><span class="lang-zh">摘要</span>{% include icon.html name="chevron" %}</button>
+      {% endif %}
+      {% if paper.codeurl and paper.codeurl != '' %}
+        <a href="{{ paper.codeurl }}"><span class="lang-en">Code</span><span class="lang-zh">代码</span>{% include icon.html name="external" %}</a>
+      {% endif %}
+      {% if paper.pdf %}<a href="{{ paper.pdf | relative_url }}">PDF{% include icon.html name="external" %}</a>{% endif %}
+      {% if paper.poster %}<a href="{{ paper.poster | relative_url }}"><span class="lang-en">Poster</span><span class="lang-zh">海报</span>{% include icon.html name="external" %}</a>{% endif %}
+      <button type="button" aria-expanded="false" aria-controls="citation-{{ key }}">BibTeX{% include icon.html name="chevron" %}</button>
+    </div>
+    {% if include.full %}{{ figure }}{% endif %}
+    {% if paper.Abstract %}
+      <div class="abstract" id="abstract-{{ key }}"{% unless include.full %} hidden{% endunless %}>
+        {% if include.full %}<h2><span class="lang-en">Abstract</span><span class="lang-zh">摘要</span></h2>{% endif %}
+        <p lang="en">{{ paper.Abstract | replace: '\%', '%' | escape }}</p>
+      </div>
+    {% endif %}
+    <div class="citation" id="citation-{{ key }}" hidden>
+      <button type="button" class="copy-citation"><span class="lang-en">Copy</span><span class="lang-zh">复制</span></button>
+      <pre><code>@{% if paper.type == 'preprint' %}misc{% else %}{{ paper.type | default: 'inproceedings' }}{% endif %}{% raw %}{{% endraw %}{{ key }}{{ year }},
+  title = {{ '{' }}{{ '{' }}{{ paper.title | escape }}}},
+  author = {{ '{' }}{{ paper.authors | remove: '*' | replace: ', ', ' and ' | escape }}},
+  {% if paper.type == 'preprint' %}eprint = {{ '{' }}{{ paper.paperurl | split: '/' | last }}},
+  archivePrefix = {arXiv}{% else %}{% if paper.type == 'article' %}journal{% else %}booktitle{% endif %} = {{ '{' }}{{ paper.venue | escape }}{% raw %}}{% endraw %}{% endif %},
+  year = {{ '{' }}{{ year }}},
+  url = {{ '{' }}{{ paper.paperurl | escape }}}
+}</code></pre>
+    </div>
   </div>
 </article>
