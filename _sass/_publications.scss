@@ -94,6 +94,11 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   margin-top: 0.45rem;
   line-height: 1.65;
 }
+.publication-authors strong {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
 .publication-venue { color: var(--site-muted); margin-top: 0.25rem; }
 .contribution { font-size: 0.78rem; color: var(--site-muted); }
 .publication-links {
