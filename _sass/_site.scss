@@ -75,6 +75,21 @@ button:disabled { cursor: default; }
   z-index: 10;
   background: var(--site-bg);
   border-bottom: 1px solid var(--site-line);
+  transition: background-color 180ms ease;
+}
+@supports (backdrop-filter: blur(14px)) or (-webkit-backdrop-filter: blur(14px)) {
+  .site-header.is-scrolled {
+    background-color: rgba(253, 252, 248, 0.85);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .site-header.is-scrolled {
+    background-color: var(--site-bg);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 .header-inner, .site-nav, .site-tools, .site-footer, .back-top {
   display: flex;
@@ -131,8 +146,20 @@ button:disabled { cursor: default; }
   .icon { width: 18px; }
 }
 .site-tools .menu-toggle, .menu-toggle[aria-expanded="true"] .icon-menu, .menu-toggle[aria-expanded="false"] .icon-close { display: none; }
+.footer-mountains {
+  display: block;
+  margin-top: clamp(1.25rem, 3vw, 2rem);
+  // Crop the blank sky while keeping both ridgelines on the footer rule.
+  height: auto;
+  aspect-ratio: 4.75;
+  object-fit: cover;
+  object-position: center bottom;
+  mix-blend-mode: multiply;
+  opacity: 0.4;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+}
 .site-footer {
-  margin-top: 5rem;
   padding-block: 1.8rem 2.5rem;
   border-top: 1px solid var(--site-line);
   color: var(--site-muted);
@@ -189,7 +216,6 @@ button:disabled { cursor: default; }
   .site-footer {
     display: grid;
     grid-template-columns: 1fr auto;
-    margin-top: 3rem;
     gap: 1rem 0.75rem;
     font-size: 0.77rem;
   }
@@ -204,6 +230,6 @@ button:disabled { cursor: default; }
 @media print {
   body { background: white; }
   .wrap { width: 100%; }
-  .site-header, .corner-cat, .back-top, .paper-filter, .publication-links button { display: none; }
+  .site-header, .corner-cat, .footer-mountains, .back-top, .paper-filter, .publication-links button { display: none; }
   .position, .publication { break-inside: avoid; }
 }

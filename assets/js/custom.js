@@ -7,6 +7,13 @@ language.addEventListener("click", () => {
   document.dispatchEvent(new Event("languagechange"));
 });
 
+const siteHeader = document.querySelector(".site-header");
+function updateHeader() {
+  siteHeader.classList.toggle("is-scrolled", window.scrollY > 0);
+}
+window.addEventListener("scroll", updateHeader, { passive: true });
+updateHeader();
+
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.getElementById("site-nav");
 

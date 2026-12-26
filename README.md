@@ -71,7 +71,7 @@ Put the photos in a folder under `images/` and add an entry to `_data/map_locati
 
 ## Design and credits
 
-The [ink-and-watercolor illustration of Dumpling](assets/images/dumpling-at-the-desk.webp) beside News is based on [the original desk photo](images/dumpling/IMG_4878.JPEG). It links to Dumpling’s album. The smaller corner cat appears farther down the homepage and on the other pages.
+The [ink-and-watercolor illustration of Dumpling](assets/images/dumpling-at-the-desk.webp) beside News is based on [the original desk photo](images/dumpling/IMG_4878.JPEG). It links to Dumpling’s album. The smaller corner cat appears farther down the homepage and on the other pages. A [watercolor mountain panorama](assets/images/mountains.webp) sits above the footer.
 
 Inter, Source Serif 4, and the two-character subset of Ma Shan Zheng are self-hosted with their SIL Open Font Licenses in `assets/fonts/`. The photography map uses Leaflet 1.9.4, TopoJSON Client 3.1.0, and U.S. Atlas 3.0.1 state boundaries from the U.S. Census Bureau. Their licenses are in `assets/map/`.
 
@@ -91,7 +91,7 @@ Style: refined naturalist's sketchbook, sensitive thin graphite and deep green i
 </details>
 
 <details>
-<summary>Previous mountain illustration prompt · built-in image generation</summary>
+<summary>Footer mountain illustration prompt · built-in image generation</summary>
 
 ```text
 Use case: illustration-story

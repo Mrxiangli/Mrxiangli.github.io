@@ -3,13 +3,14 @@ education:
     role_zh: 计算机工程博士
     organization: Purdue University
     organization_zh: 普渡大学
-    dates: 2021 – Present
-    dates_zh: 2021 至今
+    dates: Aug 2021 – Present
+    dates_zh: 2021年8月 至今
   - role: B.S. in Computer Engineering
     role_zh: 计算机工程学士
     organization: Purdue University · With Distinction
     organization_zh: 普渡大学 · 优秀毕业生
-    dates: 2015 – 2019
+    dates: Aug 2015 – May 2019
+    dates_zh: 2015年8月 – 2019年5月
 
 experience:
   - role: AI/ML System Research Intern
