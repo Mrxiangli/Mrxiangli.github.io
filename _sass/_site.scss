@@ -188,12 +188,12 @@ button:disabled { cursor: default; }
   .corner-cat { position: absolute; left: var(--gutter); width: 48px; }
   .site-footer {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: 1fr auto;
     margin-top: 3rem;
     gap: 1rem 0.75rem;
     font-size: 0.77rem;
   }
-  .site-footer a[href^="mailto"] { grid-column: 2 / -1; justify-self: end; }
+  .back-top { grid-column: 2; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
