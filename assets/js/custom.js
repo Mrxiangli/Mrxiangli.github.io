@@ -40,6 +40,24 @@ document.addEventListener("focusin", event => {
   if (!event.target.closest(".site-header")) toggleMenu(false);
 });
 
+// A horizontal swipe uses the same controls as the keyboard and pointer.
+document.querySelectorAll(".travel-hero, #photo-viewer").forEach(stage => {
+  let start;
+  stage.addEventListener("touchstart", event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  stage.addEventListener("touchend", event => {
+    if (!start || window.visualViewport?.scale > 1) return;
+    const dx = event.changedTouches[0].clientX - start.clientX;
+    const dy = event.changedTouches[0].clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    if (event.cancelable) event.preventDefault();
+    const direction = dx < 0 ? "next" : "previous";
+    stage.querySelector(`#feature-${direction}, .viewer-${direction}`).click();
+  });
+});
+
 // Match the navigation to the section just below the sticky header.
 if (document.body.classList.contains("home")) {
   const links = [...nav.querySelectorAll("[data-section]")];

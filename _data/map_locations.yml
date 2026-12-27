@@ -1,4 +1,6 @@
 - title: "Dumpling"
+  feature_order: 5
+  feature_image: "/images/dumpling/IMG_9698.JPEG"
   image_width: 1620
   image_height: 1080
   lat: 29.754646636336762
@@ -8,6 +10,8 @@
   image: "/images/dumpling/DSC_0285.JPEG" 
 
 - title: "Yellowstone National Park"
+  feature_order: 3
+  feature_image: "/images/us_travel/yellowstone/IMG_7997.JPEG"
   image_width: 1620
   image_height: 1080
   lat: 44.4280
@@ -16,6 +20,8 @@
   image: "/images/us_travel/yellowstone/IMG_7930.JPEG"
 
 - title: "Acadia National Park"
+  feature_order: 4
+  feature_image: "/images/us_travel/acadia/DSC_0529.JPEG"
   image_width: 6000
   image_height: 4000
   lat:  44.34243595361121
@@ -64,6 +70,7 @@
   image: "/images/us_travel/grandcanyon/IMG_8115.JPEG"
 
 - title: "Antelope Canyon"
+  feature_order: 2
   image_width: 1086
   image_height: 724
   lat: 36.861964
@@ -97,6 +104,8 @@
   image: "/images/us_travel/joshuatree/A9A5DE70-2FBA-4DFB-B683-E97BB1586905_1_105_c.jpeg"
 
 - title: "Great Smoky Mountains National Park"
+  feature_order: 1
+  feature_image: "/images/us_travel/great_smoky_mountains/6EF069B6-95F3-49FA-A888-7A8313CF3AB1_1_105_c.jpeg"
   image_width: 1024
   image_height: 768
   lat: 35.601164

@@ -2,15 +2,6 @@
   "use strict";
   var container = document.getElementById("gallery-container");
   var config = JSON.parse(document.getElementById("photo-album-config").textContent);
-  var header = document.querySelector(".page__inner-wrap header");
-  if (header) {
-    header.classList.add("photo-album-header");
-    var back = document.createElement("a");
-    back.href = config.galleryUrl + "?return=1";
-    back.className = "travel-control";
-    back.innerHTML = '<span class="lang-en">← Back to Gallery</span><span class="lang-zh">← 返回相册列表</span>';
-    header.appendChild(back);
-  }
 
   function normalize(path) { return path.replace(/^\/+|\/+$/g, "").toLowerCase(); }
   function assetUrl(path) { return config.baseUrl + "/" + path.replace(/^\/+/, ""); }
@@ -80,32 +71,44 @@
         return photo.path && normalize(photo.path).startsWith(target + "/");
       });
       if (!photos.length) { message("No photos in this album yet.", "此相册暂无照片。"); return; }
+      document.getElementById("album-size").textContent = photos.length;
+      document.querySelector(".photo-album-header .photo-count").hidden = false;
       var fragment = document.createDocumentFragment();
+      var row, rowEnd = 0;
       photos.forEach(function (photo, index) {
-        var card = document.createElement("div");
-        card.className = "photo";
+        // Mix pairs and trios without leaving a lone photo in the last row.
+        if (index === rowEnd) {
+          var remaining = photos.length - index;
+          rowEnd += remaining === 4 || remaining % 3 === 2 ? 2 : 3;
+          row = document.createElement("div");
+          row.className = "photo-row";
+          fragment.appendChild(row);
+        }
         var link = document.createElement("a");
         link.href = assetUrl(photo.path);
         link.className = "gallery-link";
         var img = document.createElement("img");
         img.alt = title + " — " + (index + 1);
-        img.loading = "lazy";
+        img.loading = index < 2 ? "eager" : "lazy";
         img.decoding = "async";
         var preview = photo.preview;
         if (preview && preview.sources && preview.sources.length) {
           img.width = preview.width;
           img.height = preview.height;
-          img.sizes = "(max-width: 600px) calc(100vw - 40px), (max-width: 900px) calc(50vw - 38px), (min-width: 1280px) 396px, calc(33.333vw - 31px)";
+          link.style.setProperty("--photo-ratio", preview.width / preview.height);
+          img.sizes = "(max-width: 600px) 89vw, (min-width: 1200px) 540px, 48vw";
           img.srcset = preview.sources.map(function (source) { return assetUrl(source.path) + " " + source.width + "w"; }).join(", ");
           img.src = assetUrl(preview.sources[0].path);
           // A missing generated preview should never hide the original photo.
           img.addEventListener("error", function () { img.removeAttribute("srcset"); img.src = link.href; }, { once: true });
         } else {
+          img.addEventListener("load", function () {
+            link.style.setProperty("--photo-ratio", img.naturalWidth / img.naturalHeight);
+          }, { once: true });
           img.src = link.href;
         }
         link.appendChild(img);
-        card.appendChild(link);
-        fragment.appendChild(card);
+        row.appendChild(link);
       });
       container.replaceChildren(fragment);
       container.setAttribute("aria-busy", "false");

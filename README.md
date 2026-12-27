@@ -69,6 +69,8 @@ The publication list and paper page use the same file. Omit both fields for a te
 
 Put the photos in a folder under `images/` and add an entry to `_data/map_locations.yml` with the same folder in the album link. With Pillow and PyYAML installed, run `python3 scripts/generate-photo-previews.py`. Include the originals, generated previews, and updated manifest in the same change.
 
+To feature an album at the top of the photography page, set `feature_order` to its position starting at 1. The banner uses the album cover unless you set `feature_image` to another photo in that album. Choose a landscape image with the subject near the center so it also works in the panoramic crop.
+
 ## Design and credits
 
 The [ink-and-watercolor illustration of Dumpling](assets/images/dumpling-at-the-desk.webp) beside News is based on [the original desk photo](images/dumpling/IMG_4878.JPEG). It links to Dumpling’s album. The smaller corner cat appears farther down the homepage and on the other pages. A [watercolor mountain panorama](assets/images/mountains.webp) sits above the footer.

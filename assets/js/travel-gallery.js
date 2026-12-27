@@ -14,11 +14,12 @@
   var markers = [];
   var mapPanel = document.getElementById("travel-map-panel");
   var mapToggle = document.getElementById("travel-map-toggle");
-  var mobile = window.matchMedia("(max-width: 900px)");
-  var mobileMapOpen = false;
+  var features = Array.from(document.querySelectorAll(".travel-feature"));
+  var feature = 0;
+  var mapOpen = false;
+  var tablet = window.matchMedia("(max-width: 900px)");
   var narrowGallery = window.matchMedia("(max-width: 600px)");
   var grid = document.getElementById("travel-album-grid");
-  var bounds;
   var storageKey = "photography-gallery-state";
   var saved = window.history.state && window.history.state.travelGallery;
   var currentUrl = new URL(window.location.href);
@@ -30,16 +31,17 @@
   if (saved && typeof saved === "object") {
     if (Number.isInteger(saved.page)) page = Math.max(0, Math.min(pages - 1, saved.page));
     if (Number.isInteger(saved.selected) && saved.selected >= 0 && saved.selected < cards.length) selected = saved.selected;
-    mobileMapOpen = saved.mobileMapOpen === true;
+    if (Number.isInteger(saved.feature) && features[saved.feature]) feature = saved.feature;
+    mapOpen = saved.mapOpen === true;
   }
 
   function saveState() {
-    var state = { page: page, selected: selected, mobileMapOpen: mobileMapOpen, scrollY: window.scrollY };
+    var state = { page: page, selected: selected, mapOpen: mapOpen, feature: feature, scrollY: window.scrollY };
     try { window.sessionStorage.setItem(storageKey, JSON.stringify(state)); } catch (error) { /* Optional enhancement. */ }
     try { window.history.replaceState(Object.assign({}, window.history.state, { travelGallery: state }), ""); } catch (error) { /* Optional enhancement. */ }
   }
   window.addEventListener("pagehide", saveState);
-  cards.forEach(function (card) { card.addEventListener("click", saveState); });
+  cards.concat(features).forEach(function (card) { card.addEventListener("click", saveState); });
   if (saved && Number.isFinite(saved.scrollY) && saved.scrollY >= 0) {
     function restoreScroll() {
       requestAnimationFrame(function () { requestAnimationFrame(function () { window.scrollTo(0, saved.scrollY); }); });
@@ -48,8 +50,27 @@
     else window.addEventListener("load", restoreScroll, { once: true });
   }
 
+  function showFeature(index) {
+    var focused = document.activeElement === features[feature];
+    feature = (index + features.length) % features.length;
+    features.forEach(function (link, i) { link.hidden = i !== feature; });
+    document.getElementById("feature-index").textContent = String(feature + 1).padStart(2, "0");
+    document.querySelector(".feature-track").style.setProperty("--progress", (feature + 1) / features.length);
+    if (focused) features[feature].focus({ preventScroll: true });
+  }
+  if (features.length > 1) {
+    document.querySelector(".feature-controls").hidden = false;
+    document.getElementById("feature-previous").addEventListener("click", function () { showFeature(feature - 1); });
+    document.getElementById("feature-next").addEventListener("click", function () { showFeature(feature + 1); });
+    document.querySelector(".travel-hero").addEventListener("keydown", function (event) {
+      if (event.key === "ArrowLeft") showFeature(feature - 1);
+      if (event.key === "ArrowRight") showFeature(feature + 1);
+    });
+    showFeature(feature);
+  }
+
   function renderPage() {
-    var columns = narrowGallery.matches ? 2 : 3;
+    var columns = narrowGallery.matches ? 1 : tablet.matches ? 2 : 3;
     var rows = document.createDocumentFragment();
     var row;
     cards.forEach(function (card, index) {
@@ -78,112 +99,112 @@
 
   function changePage(offset) {
     page = Math.max(0, Math.min(pages - 1, page + offset));
+    selected = -1;
+    if (map) map.closePopup();
     renderPage();
+    cards[page * pageSize].focus({ preventScroll: true });
+    grid.scrollIntoView({ block: "start" });
     saveState();
-    // Keep keyboard focus usable when the clicked end-page button is disabled.
-    if (document.activeElement === previous && previous.disabled) next.focus();
-    if (document.activeElement === next && next.disabled) previous.focus();
   }
   previous.addEventListener("click", function () { changePage(-1); });
   next.addEventListener("click", function () { changePage(1); });
   document.getElementById("travel-pagination").hidden = pages <= 1;
+  tablet.addEventListener("change", renderPage);
   narrowGallery.addEventListener("change", renderPage);
   renderPage();
 
+  var map;
   function mapUnavailable() {
     document.getElementById("travel-map-error").hidden = false;
     document.getElementById("photo-map").hidden = true;
     document.getElementById("travel-map-reset").hidden = true;
   }
-  if (!window.L || !window.topojson) {
-    mapUnavailable();
-    return;
-  }
 
-  var mapElement = document.getElementById("photo-map");
-  var map = L.map(mapElement, {
-    scrollWheelZoom: false, zoomSnap: 0.25, zoomDelta: 0.5,
-    minZoom: 2, maxZoom: 9, zoomControl: false,
-    maxBounds: [[15, -135], [58, -55]]
-  }).setView([37.8, -96], 4);
-  L.control.zoom({ position: "bottomright" }).addTo(map);
-  // The album locations and the map are both served locally.
-  fetch(mapElement.dataset.states)
-    .then(function (response) { return response.json(); })
-    .then(function (atlas) {
-      L.geoJSON(topojson.feature(atlas, atlas.objects.states), {
-        interactive: false,
-        style: { color: "#fdfcf8", weight: 1, fillColor: "#bed3c9", fillOpacity: 1 },
-        attribution: '<a href="https://github.com/topojson/us-atlas">U.S. Atlas</a>'
+  function createMap() {
+    if (!window.L || !window.topojson) {
+      mapUnavailable();
+      return;
+    }
+
+    var mapElement = document.getElementById("photo-map");
+    map = L.map(mapElement, {
+      scrollWheelZoom: false, zoomSnap: 0.25, zoomDelta: 0.5,
+      minZoom: 2, maxZoom: 9, zoomControl: false,
+      maxBounds: [[15, -135], [58, -55]]
+    }).setView([37.8, -96], 4);
+    L.control.zoom({ position: "bottomright" }).addTo(map);
+    // The album locations and the map are both served locally.
+    fetch(mapElement.dataset.states)
+      .then(function (response) { return response.json(); })
+      .then(function (atlas) {
+        L.geoJSON(topojson.feature(atlas, atlas.objects.states), {
+          interactive: false,
+          style: { color: "#fdfcf8", weight: 1, fillColor: "#bed3c9", fillOpacity: 1 },
+          attribution: '<a href="https://github.com/topojson/us-atlas">U.S. Atlas</a>'
+        }).addTo(map);
+      })
+      .catch(mapUnavailable);
+
+    cards.forEach(function (card, index) {
+      var lat = Number(card.dataset.lat);
+      var lng = Number(card.dataset.lng);
+      if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+      var marker = L.marker([lat, lng], {
+        title: card.dataset.title,
+        alt: card.dataset.title,
+        icon: L.divIcon({ className: "travel-map-dot", html: '<span></span>', iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -10] })
       }).addTo(map);
-    })
-    .catch(mapUnavailable);
+      marker.albumIndex = index;
+      var popup = document.createElement("a");
+      popup.href = card.href;
+      popup.textContent = card.dataset.title;
+      var thumbnail = document.createElement("img");
+      thumbnail.src = card.querySelector("img").src;
+      thumbnail.alt = "";
+      popup.prepend(thumbnail);
+      popup.addEventListener("click", saveState);
+      marker.bindPopup(popup, { minWidth: 150, maxWidth: 150, closeButton: false });
+      marker.on("click", function () {
+        selected = index;
+        page = Math.floor(index / pageSize);
+        renderPage();
+        saveState();
+        selectionStatus.textContent = card.dataset.title;
+      });
+      card.addEventListener("mouseenter", function () { marker.setZIndexOffset(1000); });
+      card.addEventListener("mouseleave", function () { marker.setZIndexOffset(0); });
+      markers.push(marker);
+    });
 
-  cards.forEach(function (card, index) {
-    var lat = Number(card.dataset.lat);
-    var lng = Number(card.dataset.lng);
-    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
-    var marker = L.marker([lat, lng], {
-      title: card.dataset.title,
-      alt: card.dataset.title,
-      icon: L.divIcon({ className: "travel-map-dot", html: '<span></span>', iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -10] })
-    }).addTo(map);
-    marker.albumIndex = index;
-    var popup = document.createElement("a");
-    popup.href = card.href;
-    popup.textContent = card.dataset.title;
-    popup.addEventListener("click", saveState);
-    marker.bindPopup(popup);
-    marker.on("click", function () {
-      selected = index;
-      page = Math.floor(index / pageSize);
+    var bounds = L.featureGroup(markers).getBounds();
+    renderPage();
+    function showAllPlaces() {
+      if (bounds.isValid()) map.fitBounds(bounds, { padding: [25, 25], maxZoom: 5, animate: false });
+    }
+    showAllPlaces();
+    var reset = document.getElementById("travel-map-reset");
+    reset.hidden = false;
+    reset.addEventListener("click", function () {
+      selected = -1;
       renderPage();
       saveState();
-      selectionStatus.textContent = card.dataset.title;
-      // The selected card is directly below the optional map on small screens.
-      if (mobile.matches) card.focus({ preventScroll: true });
+      map.closePopup();
+      showAllPlaces();
     });
-    card.addEventListener("mouseenter", function () { marker.setZIndexOffset(1000); });
-    card.addEventListener("mouseleave", function () { marker.setZIndexOffset(0); });
-    markers.push(marker);
-  });
-
-  if (markers.length) bounds = L.featureGroup(markers).getBounds();
-  renderPage();
-  function showAllPlaces() {
-    if (bounds) map.fitBounds(bounds, { padding: [25, 25], maxZoom: 5, animate: false });
   }
-  var reset = document.getElementById("travel-map-reset");
-  reset.hidden = false;
-  reset.addEventListener("click", function () {
-    selected = -1;
-    renderPage();
-    saveState();
-    map.closePopup();
-    showAllPlaces();
-  });
 
   function updateMapLayout() {
-    mapToggle.hidden = !mobile.matches;
-    mapPanel.hidden = mobile.matches && !mobileMapOpen;
-    mapToggle.setAttribute("aria-expanded", String(!mapPanel.hidden));
-    mapToggle.innerHTML = mobileMapOpen
-      ? '<span class="lang-en">Hide map</span><span class="lang-zh">隐藏地图</span>'
-      : '<span class="lang-en">Show map</span><span class="lang-zh">显示地图</span>';
-    if (!mapPanel.hidden) {
-      requestAnimationFrame(function () { map.invalidateSize(); showAllPlaces(); });
-    }
+    mapPanel.hidden = !mapOpen;
+    mapToggle.setAttribute("aria-expanded", String(mapOpen));
+    if (!mapOpen) return;
+    if (map) map.invalidateSize();
+    else createMap();
   }
+  mapToggle.hidden = false;
   mapToggle.addEventListener("click", function () {
-    mobileMapOpen = !mobileMapOpen;
+    mapOpen = !mapOpen;
     updateMapLayout();
     saveState();
   });
-  mobile.addEventListener("change", updateMapLayout);
-  if (window.ResizeObserver) {
-    new ResizeObserver(function () {
-      if (!mapPanel.hidden) map.invalidateSize();
-    }).observe(document.getElementById("photo-map"));
-  }
   updateMapLayout();
 }());
